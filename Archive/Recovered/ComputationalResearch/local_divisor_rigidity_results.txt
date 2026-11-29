@@ -1,0 +1,21 @@
+2 {'contracting': 1}
+3 {'contracting': 1}
+4 {'contracting': 2}
+5 {'contracting': 5}
+6 {'contracting': 6}
+7 {'contracting': 14}
+8 {'contracting': 26, 'old': 5, 'incoming': 2, 'outgoing': 2, 'joint': 1, 'gcd1_old': 5, 'gcd1_joint': 1}
+9 {'contracting': 42}
+10 {'contracting': 82}
+11 {'contracting': 135}
+12 {'contracting': 271}
+13 {'contracting': 546, 'old': 3, 'incoming': 0, 'outgoing': 0, 'joint': 0, 'gcd1_old': 3, 'gcd1_joint': 0}
+14 {'contracting': 915}
+15 {'contracting': 1853}
+16 {'contracting': 3652, 'old': 354, 'incoming': 130, 'outgoing': 112, 'joint': 12, 'gcd1_old': 351, 'gcd1_joint': 12}
+17 {'contracting': 6429}
+18 {'contracting': 12808, 'old': 2, 'incoming': 0, 'outgoing': 0, 'joint': 0, 'gcd1_old': 2, 'gcd1_joint': 0}
+19 {'contracting': 22637}
+20 {'contracting': 45487}
+TOTAL {'contracting': 94912, 'old': 364, 'incoming': 132, 'outgoing': 114, 'joint': 13, 'gcd1_old': 361, 'gcd1_joint': 13}
+joint-only gcd-one example: ([1, 2, 2], [1, 1, 1], ([7, 5, 5], [7, 5, 17], [13, 15, 3], [61, 47, 35]), [(True, 37544, 38720), (True, 132392, 133760), (True, 129800, 132392), (False, 25161224, 24116456)])

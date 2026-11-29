@@ -1,3 +1,13 @@
 # Preserve binary publication assets exactly
 *.pdf -text
 *.zip -text
+
+# Preserve recovered and deployed visualization bytes exactly
+/Visualizations/Historical/** -text
+/Visualizations/v5.1/** -text
+/docs/** -text
+/Documentation/Preservation/PHASE1-SHA256SUMS.txt -text
+
+# Exact historical research bytes; do not normalize archived sources
+/Archive/Recovered/** -text
+/Documentation/Preservation/PHASE2-SHA256SUMS.txt -text

@@ -1,0 +1,12 @@
+One Majorana degree pair: dV1/dln(mu)=+m^4/(16 pi^2).
+Counterterm beta at fixed background and mass function = -m^4/(16 pi^2).
+If Vtree=c M^4 F^4+..., beta_c=-1/(16 pi^2) for this loop alone.
+F~3 y^2 at cusp; original bounded class-polynomial potentials cannot absorb F^4 running.
+F modular invariant: direct numerical S,T checks passed.
+D | m*/M | k=d ln m/d ln y | f^2 m_phi,tree^2/A | shift coeff (delta ln y / epsilon) | linear shift (epsilon=.01) | numerical local shift
+3 | 9.234476299213 | 1.812971239293 | 230.3242021292 | -9.96922979525e-5 | -9.96922979525e-7 | -9.969044555751e-7
+37 | 111.0000000344 | 1.999999992113 | 2921.402932061 | -8.670592999241e-6 | -8.670592999241e-8 | -8.67054802087e-8
+137 | 411.0 | 2.0 | 10817.08642359 | -2.341693032547e-6 | -2.341693032547e-8 | -2.341686846375e-8
+All assertions passed. The shift is prescription-dependent; allowed finite counterterms can change it.
+This rank-one test retains two massless sterile modes if used as a sterile-neutrino mass matrix; it does not justify integrating all three out.
+No full RG flow, UV completion, realistic masses, or cosmological constant prediction.

@@ -3,7 +3,7 @@
 **A formally verified research program in arithmetic dynamics,
 number theory, modular geometry and spectral analysis.**
 
-## v2.7 published release
+## v2.7 published release and v2.7.1 preservation candidate
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24633224.svg)](https://doi.org/10.5281/zenodo.24633224)
 
@@ -26,8 +26,12 @@ On November 28, 2026, all 64 proof-bearing modules were compiled
 and imported into one Lean environment. The unified kernel axiom
 audit passed for 1,056 distinct theorem names.
 
-The local audit is complete. Automated reproduction results
-are available through GitHub Actions.
+The original local audit is complete. A fresh Windows audit on November 28, 2026
+reproduced all 64 source identities, 1,056 theorem names and individual axiom
+dependencies after the preservation changes were staged. The preservation
+update adds archival and visualization resources, not new audited theorems.
+See [verification status](VERIFICATION.md) and [preservation documentation](Documentation/Preservation/README.md).
+The candidate still requires clean-checkout CI and publication review.
 
 ## Start here
 
@@ -40,6 +44,8 @@ are available through GitHub Actions.
 | [Verification documentation](VERIFICATION.md) | Kernel audit methodology and reproduction |
 | [Reproducibility package](Reproducibility/Collatz_Runyan_v2_7_Master_Paper_Reproducibility.zip) | Manuscript, Python scripts, figures and inventories |
 | [Visualizations](Visualizations/README.md) | Scientific figure resources |
+| [Interactive visualization lab](docs/index.html) | v5.1 animation edition; static hosting pending |
+| [Research preservation](Documentation/Preservation/README.md) | Historical assets and preservation checkpoint |
 | [Changelog](CHANGELOG.md) | Research development history |
 | [Historical archive](Archive/README.md) | Earlier papers, programs and experiments |
 
@@ -114,8 +120,9 @@ and [unified axiom report](Collatz%20Research%20v2.7/audit/evidence/unified-axio
 ## Repository organization
 
 The original versioned Lean research directories retain their
-published paths. Historical non-Lean material is preserved under
-`Archive/Legacy/`.
+published paths. Historical material is preserved under `Archive/Legacy/` and
+`Archive/Recovered/`, with historical visualizations under `Visualizations/`.
+Recovered historical Lean files and stage archives are not active build inputs.
 
 The canonical new spectral sources are located in
 `Collatz Research v2.7/`.

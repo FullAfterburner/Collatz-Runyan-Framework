@@ -1,0 +1,35 @@
+Pell boosts: D, rapidity, gamma, v/c
+3 1.31695789692482 2 0.866025403784438647
+37 4.98355970528982 73 0.999906169364090908
+137 16.3141677344483 6083073 0.999999999999986488
+
+Near-identity arithmetic boosts and normalized commutator residuals
+p=9 q=34 epsilon=-0.0754688521646 error=0.07573159121
+p=14 q=53 epsilon=0.0289326629578 error=0.02894746426
+p=37 q=140 epsilon=-0.0176035262491 error=0.01760685993
+p=51 q=193 epsilon=0.0113291367086 error=0.01133002532
+p=88 q=333 epsilon=-0.00627438954054 error=0.006274540491
+p=139 q=526 epsilon=0.00505474716806 error=0.005054826094
+p=227 q=859 epsilon=-0.00121964237248 error=0.001219643481
+p=1047 q=3962 epsilon=0.000176177678133 error=0.0001761776815
+p=6509 q=24631 epsilon=-0.000162576303681 error=0.0001625763063
+p=7556 q=28593 epsilon=1.36013744526e-5 error=1.360137445e-5
+p=89625 q=339154 epsilon=-1.29611847025e-5 error=1.29611847e-5
+p=97181 q=367747 epsilon=6.4018975006e-7 error=6.401897501e-7
+p=2033245 q=7694094 epsilon=-1.5738970133e-7 error=1.573897013e-7
+p=8230161 q=31144123 epsilon=1.06309447408e-8 error=1.063094474e-8
+p=117255499 q=443711816 epsilon=-8.55647495897e-9 error=8.556474959e-9
+p=125485660 q=474855939 epsilon=2.07446978179e-9 error=2.074469782e-9
+p=619198139 q=2343135572 epsilon=-2.58595831801e-10 error=2.585958318e-10
+p=5079070772 q=19219940515 epsilon=5.70312738533e-12 error=5.703127385e-12
+p=229177382879 q=867240458747 epsilon=-1.9550994611e-12 error=1.955099461e-12
+
+Spherical ansatz G^t_t = (r*Derivative(f(r), r) + f(r) - 1)/r**2
+Schwarzschild-de Sitter G^mu_nu + Lambda delta^mu_nu = 0 (symbolic).
+Flat FLRW G_00 = 3*Derivative(a(t), t)**2/a(t)**2 ; G_11 = -2*a(t)*Derivative(a(t), (t, 2)) - Derivative(a(t), t)**2
+
+G_ind E_UV^2 = 10.605587930686221
+Solar limb deflection (arcsec): 1.7511903255599846
+Mercury perihelion (arcsec/Julian century): 42.980675766426145
+Scope: standard GR metric ansatz, continuum and EH dynamics assumed; arithmetic group closure and local holonomy are kinematic. No independent c, G, Lambda or proof of emergent manifold.
+All implemented assertions passed.

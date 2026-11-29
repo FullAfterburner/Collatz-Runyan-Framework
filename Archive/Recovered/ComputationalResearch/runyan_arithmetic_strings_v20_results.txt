@@ -1,0 +1,35 @@
+multiplier 3 affine commutator (Fraction(1, 1), Fraction(-1, 3))
+multiplier 5 affine commutator (Fraction(1, 1), Fraction(-1, 5))
+multiplier 7 affine commutator (Fraction(1, 1), Fraction(-1, 7))
+
+Periodic arithmetic Laplacian: direct matrix vs Fourier
+N=   8 step=   5 max error=8.882e-16
+N=  16 step=   5 max error=3.109e-15
+N=  32 step=  21 max error=1.887e-15
+N=  64 step=  21 max error=2.220e-15
+N= 128 step=  85 max error=5.329e-15
+N= 256 step=  85 max error=3.997e-15
+
+Continuum benchmark: L=c=hbar=1; p=1; vacuum energy subtract bulk (and open boundary)
+N=  16 omegaC/(2pi)=0.9935868511 omegaO/pi=0.9983943930 EC=-0.5239355244 EO=-0.1309207262
+N=  32 omegaC/(2pi)=0.9983943930 omegaO/pi=0.9995984531 EC=-0.5236829048 EO=-0.1309049511
+N=  64 omegaC/(2pi)=0.9995984531 omegaO/pi=0.9998996042 EC=-0.5236198043 EO=-0.1309010081
+N= 128 omegaC/(2pi)=0.9998996042 omegaO/pi=0.9999749005 EC=-0.5236040325 EO=-0.1309000225
+N= 256 omegaC/(2pi)=0.9999749005 omegaO/pi=0.9999937251 EC=-0.5236000898 EO=-0.1308997760
+N= 512 omegaC/(2pi)=0.9999937251 omegaO/pi=0.9999984313 EC=-0.5235991042 EO=-0.1308997144
+N=1024 omegaC/(2pi)=0.9999984313 omegaO/pi=0.9999996078 EC=-0.5235988577 EO=-0.1308996991
+
+Mixed translation benchmark: low-mode speed ratio sqrt(1+a^2), assuming equal springs
+a=3 finite ratio=3.162236982 limit=3.162277660
+a=5 finite ratio=5.098826925 limit=5.099019514
+a=7 finite ratio=7.070534936 limit=7.071067812
+
+Matrix endpoint mass operator: A tensor identity, ad_A^2
+k=1 N=2 zero=2 massive=2 mass2/M2=936
+k=2 N=4 zero=8 massive=8 mass2/M2=936
+k=3 N=8 zero=32 massive=32 mass2/M2=936
+k=4 N=16 zero=128 massive=128 mass2/M2=936
+
+Arithmetic torus calibration test: squarefree independent D=3,37,137
+primitive signed triples in [-2,2]: 4096 phase-real: 32
+All assertions passed.

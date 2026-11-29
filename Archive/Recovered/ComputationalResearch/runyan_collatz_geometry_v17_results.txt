@@ -1,0 +1,25 @@
+n= 2 N=   4 parity and adjacency exact; spectrum max error=2.22e-16
+n= 3 N=   8 parity and adjacency exact; spectrum max error=1.33e-15
+n= 4 N=  16 parity and adjacency exact; spectrum max error=1.78e-15
+n= 5 N=  32 parity and adjacency exact; spectrum max error=1.33e-15
+n= 6 N=  64 parity and adjacency exact; spectrum max error=1.44e-15
+n= 7 N= 128 parity and adjacency exact; spectrum max error=2.66e-15
+n= 8 N= 256 parity and adjacency exact; spectrum max error=3.77e-15
+n= 9 N= 512 parity and adjacency exact; spectrum max error=6.22e-15
+
+Infinite-volume normalized heat trace; continuous-time generator L=I-(P+P^T)/2
+t          log(P_return)      d_s(t)      -log(P)/t^(1/3)
+      1      -0.8775057370    1.51966987       0.877505737
+      3      -2.0328059040    2.61070260       1.409468892
+     10      -3.8526352242    3.52542832       1.788234864
+     30      -6.1610447098    4.99417484       1.982807755
+    100      -9.8707502238    7.51289685       2.126588670
+    300     -14.8811160168   10.94249811       2.222943465
+   1000     -23.0251451374   16.48605380       2.302514514
+   3000     -33.9956892059   23.91006425       2.357129439
+  10000     -51.7489327427   35.87060234       2.401972684
+ 100000    -114.0496131793   77.65079785       2.457124430
+Asymptotic constant C = 2.5200441426301907
+Affine commutator = translation by -1/3: verified exactly.
+Finite branch isometry relations passed for n=1..8.
+Branch Hermitian determinant signature (+---) and diagonal spin boost verified symbolically.

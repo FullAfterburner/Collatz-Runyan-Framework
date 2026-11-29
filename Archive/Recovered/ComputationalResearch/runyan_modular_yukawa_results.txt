@@ -1,0 +1,14 @@
+Exact symbolic proof: Tr H = 6 sum |Y|^2; Tr H^2 = 18 (sum |Y|^2)^2.
+Hence largest singular value = sum of other two (Heron identity).
+Max errors at 5 modular points: Y relation, S, T, weight4 S covariance, weight4 T covariance: [2.48253415e-16 4.44102762e-16 2.22044605e-16 1.86574511e-15
+ 1.39228577e-15]
+Original conditional masses meV: [ 1.85908852  8.87841259 50.2439669 ] ratio: 4.775680379220649 sum: 60.98146801920291
+Direct texture mass sum residual m3-m2-m1: 39.506465786667846
+Restricted inverse texture residual 1/m1-1/m2-1/m3 (1/meV): 0.4053623661731852
+Direct NO predicted solar/atmospheric ratio with original r: 0.673922894234992 measured ratio: 0.029896866322887745
+Inverse NO requires 1 < r < 2; original r: 4.775680379220649
+Direct texture NO necessary mass solution meV: [28.11864947587885, 29.428361292252443, 57.547010768130626] sum: 115.09402153626192 m2/m1: 1.0465780484051024
+Restricted inverse texture NO necessary mass solution meV: [11.02222485975341, 14.0306607420665, 51.40514994491278] sum: 76.45803554673269 m2/m1: 1.2729427062677794
+Weight4 illustrative only, tau= (0.23+1.17j) coefficients (1, 0.3, -0.2); dimensionless masses: [0.61041197 1.62000965 2.44078252] sum-rule residual: 0.21036090957007603
+No weight4 fit performed. No modulus stabilization, no CFT-to-particle map.
+All assertions passed.

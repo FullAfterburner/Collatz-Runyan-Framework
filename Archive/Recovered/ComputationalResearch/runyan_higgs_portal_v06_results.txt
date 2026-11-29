@@ -1,0 +1,22 @@
+Exact flat-direction Hessian checks passed.
+Inputs GeV: v=246.22, mh=125.25, mW=80.377, mZ=91.1876, mt=172.5; lighter fermions neglected
+Gauge/top fourth moment -10167360968.1 GeV^4; minimal moment -9921261350.88 GeV^4
+Extra real scalar threshold 315.603435844 GeV
+w, lambdaH, lambdaHS, lambdaS, doublet fraction heavy, minimal scalon mass^2
+500.0 0.10413180992535077 -0.02525166750611379 0.006123457493886205 0.8048308176019631 -404.52162823201587
+1000.0 0.12198803935241334 -0.007395438079051255 0.00044834317094874526 0.9428409389988094 -118.47196437631504
+3000.0 0.12851777756351596 -0.0008656998679486268 5.831382051373274e-06 0.9933090384867171 -13.868166134297171
+10000.0 0.12930508714251943 -7.83902889451523e-05 4.752355484770244e-08 0.9993941244237567 -1.2557811207514757
+Extended model: one Z2-odd real X with mX^2=lambdaXS*w^2, w=1000 GeV
+mX=300.0 lambdaXS=0.09 B=-2.56312281e-06 scalon_m2=-21.7480825 scalon_m=nan Vmin=1441659.03
+mX=350.0 lambdaXS=0.1225 B=7.15627682e-06 scalon_m2=60.7209681 scalon_m=7.79236601 Vmin=-4025133.35
+mX=400.0 lambdaXS=0.16 B=2.20652202e-05 scalon_m2=187.223267 scalon_m=13.6829554 Vmin=-12410846.5
+mX=500.0 lambdaXS=0.25 B=7.39958405e-05 scalon_m2=627.854285 scalon_m=25.0570207 Vmin=-41619844
+mX=700.0 lambdaXS=0.49 B=0.000323938338 scalon_m2=2748.61496 scalon_m=52.4272349 Vmin=-182202986
+125 GeV scalon branch w=0.0: orthogonal scalar=540.362396 GeV, doublet fraction=1
+125 GeV scalon branch w=100.0: orthogonal scalar=559.001538 GeV, doublet fraction=0.858405653
+125 GeV scalon branch w=1000.0: orthogonal scalar=1072.66409 GeV, doublet fraction=0.057159061
+Illustrative y=0.01, w=1000: matched masses 52.9705854078, 252.970585408 GeV; fourth moments cancel exactly
+500 GeV X example: vacuum magnitude/dark energy (2.6e-47 GeV^4)=1.60076323148e+54
+Induced gravity G*EUV^2=10.6055879307 (matched sectors only); if EUV=w and w=1000 GeV, G=1.06055879307e-05 GeV^-2
+Cutoff needed for observed G~6.708e-39 GeV^-2: 3.97622404782e+19 GeV (matching, not prediction)

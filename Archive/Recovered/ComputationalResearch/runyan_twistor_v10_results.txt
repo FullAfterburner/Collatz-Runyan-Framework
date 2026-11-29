@@ -1,0 +1,17 @@
+Exact Pell lifts, determinant, twistor incidence and null separation
+D=3: spin lift a=sqrt(2)/2 + sqrt(6)/2, rapidity=1.31695789692, checks PASS
+D=37: spin lift a=6 + sqrt(37), rapidity=4.98355970529, checks PASS
+D=137: spin lift a=1744 + 149*sqrt(137), rapidity=16.3141677344, checks PASS
+Penrose contour spinor components: [1, 0, 0, 0, 0]
+Complex 3-point Einstein amplitude / (kappa/2): 1 little-group rescaling: 1296/625
+All 9 spatial Dirac spin-sum traces verified exactly.
+300 seeded physical momenta: trace residual=3.502e-16, paired cut residual=1.982e-16, opposite-projection residual=9.172e-17
+Angular integrated boson fraction: 2*beta**2/5
+masses: [0.05297059 0.25297059] pair threshold ratio: 4.77568037922065
+n=1, moment factor B(n,5/2)/4^n=1/10, total F coefficient=0.0098160304287
+n=2, moment factor B(n,5/2)/4^n=1/140, total F coefficient=-0.239847954851
+n=3, moment factor B(n,5/2)/4^n=1/1260, total F coefficient=9.48039550596
+n=4, moment factor B(n,5/2)/4^n=1/9240, total F coefficient=-460.7024092
+Exact rational inverse-mass moment recurrence verified for n=0,...,6.
+Dispersive series check z/s_min=0.3: 3.06437837404e-05, abs error=0.000e+00
+All assertions passed. No interacting graviton loop or UV completion tested.

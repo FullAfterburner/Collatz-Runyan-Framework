@@ -17,3 +17,7 @@ their original directory context.
 
 The pre-consolidation repository remains available in Git
 history at commit 178a78f09608c1a2158e6a7ce64868ec4207b909.
+
+## Recovered research
+
+See [Recovered research](Recovered/) for additional original computational programs, historical Lean revisions and manuscripts. These are archived separately from active proof modules.

@@ -1,0 +1,16 @@
+# Collatz–Runyan 3D Visualization Suite v5.1
+Animation Edition · companion to the unchanged CRF v2.7 mathematical checkpoint.
+
+## Open and explore
+Open `Collatz_Runyan_3D_Visualization_Suite_v5_1.html` in Chrome or Edge. The full interface is self-contained and requires no network, CDN, account or extra software. Select any interactive 3D chart, then use **Start auto-rotate**, **Pause auto-rotate**, the speed selector and **Reset camera**. Rotation is a camera orbit, not a change in mathematical data. Manual dragging, wheel use, changing views and hiding the tab stop the orbit. Existing camera presets and PNG export remain available. If WebGL is unavailable, the original static chart fallbacks appear; the independent canvas animation lab still works.
+
+Select **Open animation lab** to see three additional finite demonstrations: standard Collatz orbit (exact BigInt arithmetic, seeds 1–1,000,000,000; at most 2,000 transitions), truncated Gaussian/theta weights (n = −12…12, t = 0.02…2), and finite Basel sums (N = 1…2,000). Play, pause, reset, scrub or vary the speed. These are three supplemental 2D numerical animations, not new 3D environments. They do not prove universal Collatz convergence, the Riemann hypothesis or a physical model. No new Lean proofs or kernel audit were performed.
+
+## Online hosting (optional)
+`index.html` and the named v5.1 HTML can be placed in the same directory on a static web host, including GitHub Pages. The index redirects to the self-contained suite. Deploy only those two files for the public browser version; the complete ZIP is a separate reproducibility/preservation artifact. Do not upload the private audit transcripts or unreviewed supplementary historical material as part of the website. This edition has not been deployed or uploaded to GitHub or Zenodo. A GitHub Pages URL depends on the repository's Pages configuration; no live URL is asserted.
+
+## Preservation and rebuild
+All 85 serialized v5.0 plot objects (including the 50 legacy v4 objects) are byte-identical to the previous version. `Baseline/CRF_Visualization_v5_Complete.zip` preserves the entire v5.0 distribution, including the original v4, builder, data, previews and original checksums. The patch source is in `Source/`. From this directory run `python Source/build_animation.py` (standard library only); the builder reads the original v5 HTML from the baseline ZIP, checks its expected SHA-256, applies the animation patch, and checks the original serialized plot payload for exact equality. No previous edition is modified. `SHA256SUMS.txt` and `MANIFEST.json` inventory the distributed files except themselves.
+
+## Validation and limitations
+Chromium in-memory smoke test: 85 navigation entries, default Stage 6, Collatz seed 27 reaches 1 in 111 transitions, seed 1 zero transitions, playback advances, scrubbing to endpoint works, theta endpoint t=2, Basel endpoint N=2,000, no page errors or external HTTP requests. WebGL is blocked in the testing environment, and file URL navigation is blocked by its administrator policy; camera rotation must be verified on a real WebGL desktop (e.g. Chrome with the RTX 5080). `animation_lab_preview.png` is an actual test-browser rendering of the Basel demo, not a simulated screenshot.

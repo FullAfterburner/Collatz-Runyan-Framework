@@ -1,0 +1,7 @@
+Eligible starts: 6665; range 4..10000, n not divisible by 3
+Prefixes checked: 23045; cap 1000 steps per start
+First descents: 6665; unfinished: 0
+Sixth-power certificates: 6664; ninth-power certificates: 6664
+Ninth only: 0; sixth only: 0
+Differing examples (n,k,a,endpoint,six,nine): []
+All exact assertions passed.

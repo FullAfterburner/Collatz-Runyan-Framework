@@ -1,0 +1,299 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.85in,headheight=15pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,booktabs,tabularx,array,xcolor,fancyhdr,hyperref}
+\definecolor{navy}{HTML}{183A53}
+\hypersetup{colorlinks=true,linkcolor=navy,urlcolor=navy,pdftitle={Arithmetic Branch Algebras, String Limits and D-Brane Intersection: Theorem and Lemma Edition},pdfauthor={Jake Thomas Runyan}}
+\pagestyle{fancy}\fancyhf{}\lhead{\small\textsc{Collatz--Runyan Framework}}\rhead{\small Theorem--lemma edition $\bullet$ v2.1L}\cfoot{\small\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{3pt}
+\newtheorem{theorem}{Theorem}\newtheorem{lemma}{Lemma}[section]\newtheorem{corollary}{Corollary}
+\theoremstyle{definition}\newtheorem*{definition}{Definition}
+\newcommand{\Z}{\mathbb Z}\newcommand{\Q}{\mathbb Q}\newcommand{\R}{\mathbb R}\newcommand{\C}{\mathbb C}\newcommand{\HH}{\mathcal H}
+\begin{document}
+{\color{navy}\small\textsc{Independent mathematical research / expanded proof edition}}\par\vspace{5pt}
+{\LARGE\bfseries Arithmetic Branch Algebras, String Limits and a D-Brane Intersection Obstruction\par}
+\vspace{4pt}{\large Theorems, Supporting Lemmas and Complete Proofs\par}
+\vspace{3pt}Collatz--Runyan Framework, version 2.1L (expands v2.1R)\par
+Jake Thomas Runyan \hfill 25 November 2026\par\hrule\vspace{6pt}
+\textbf{Abstract.} We develop five results of the corrected v2.1R proof edition into an explicit chain of lemmas, theorems and corollaries. The Collatz inverse branches give finite matrix algebras; their elementary Hermitian space carries a Lorentzian determinant. The rational affine commutator yields finite cycles with a rescaled circular limit, and a chosen harmonic action on these cycles has an exactly calculable Casimir energy. For the specified flat arithmetic six-torus, integral phase-zero special Lagrangian three-classes lie in a primitive rank-four isotropic subgroup of the rank-20 homology lattice, precluding net chiral intersections in the stated bulk D6-brane model. Each lemma is proved, and the final theorem is supplemented by an exact homology audit. Physical interpretations and unproved emergence claims are explicitly separated.
+
+\section*{Reading guide and dependency map}
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}p{.24\linewidth}p{.23\linewidth}X@{}}\toprule
+Main theorem & Supporting lemmas & Result \\\midrule
+1. Branch algebra & 1.1--1.3 & Faithful $M_{2^k}(\C)$ representation \\
+2. Lorentzian form & 2.1--2.2 & Real signature $(1,3)$ and invariant cone \\
+3. Circle limit & 3.1--3.3 & Cyclic orbit and metric convergence \\
+4. Casimir energy & 4.1--4.4 & Spectrum, oscillator energy and subtraction \\
+5. D-brane obstruction & 5.1--5.5 & Integral constraints and isotropy \\\bottomrule
+\end{tabularx}
+\end{center}
+\textbf{Conventions.} Products of maps act from right to left. $*$ denotes Hilbert adjoint or conjugate transpose. Homology and cohomology are integral unless otherwise specified. A phase-zero special Lagrangian cycle is oriented by the positive real calibration. All continuum limits specify the metric or physical scaling used. The input is the v2.1R corrected proof paper \cite{v21}; its original statements and corrections are retained. The new organization makes dependencies explicit and adds proofs of cylinder structure, the free-end cross-check and the nonvacuity of the homology bound.
+
+\section{Inverse branches and finite matrix algebras}
+Define $T:\Z_2\to\Z_2$ by $T(x)=x/2$ on even $x$, and $T(x)=(3x+1)/2$ on odd $x$. The two inverse maps are $f_0(y)=2y$, $f_1(y)=(2y-1)/3$. Let $\mu$ be normalized Haar probability measure on the additive group $\Z_2$. The parity coding is consistent with the known $2$-adic shift conjugacy \cite{bernstein}.
+\begin{lemma}[Parity cylinders and Haar scaling]\label{lem:cyl}
+The $f_i$ are bijections onto the two disjoint parity cylinders. For a word $w=(w_1,\ldots,w_k)$, the map $f_w=f_{w_1}\circ\cdots\circ f_{w_k}$ has image a single residue class modulo $2^k$. The $2^k$ images partition $\Z_2$ and each has measure $2^{-k}$.
+\end{lemma}
+\begin{proof}
+Since $3$ is a $2$-adic unit, both formulas are well defined. The first image is $2\Z_2$ and the second is $1+2\Z_2$; in each case $T f_i=\mathrm{id}$ and $f_iT$ is the identity on its cylinder. A word with $m$ occurrences of $1$ has affine linear coefficient $2^k/3^m$, so its image is a translate of $2^k\Z_2$. Distinct words disagree at a first digit, and injectivity of the shared initial maps gives disjoint images. Since there are exactly $2^k$ cosets, the images exhaust them. Haar invariance assigns equal mass $2^{-k}$ to each. More generally $\mu(f_i(B))=\mu(B)/2$ for Borel $B$: multiplication by a unit and translation preserve Haar measure, while multiplication by $2$ identifies $\Z_2$ with its index-two subgroup with normalized restricted measure.
+\end{proof}
+\begin{lemma}[Branch isometries]\label{lem:iso}
+On $\HH=L^2(\Z_2,\mu)$ set
+\begin{equation}\label{eq:S} (S_i\psi)(x)=\sqrt2\,\mathbf1_{f_i(\Z_2)}(x)\psi(Tx).
+\end{equation}
+Then $(S_i^*\varphi)(y)=\varphi(f_i(y))/\sqrt2$, $S_i^*S_j=\delta_{ij}I$, and $S_0S_0^*+S_1S_1^*=I$.
+\end{lemma}
+\begin{proof}
+Changing variables $x=f_i(y)$ using Lemma~\ref{lem:cyl} gives $\|S_i\psi\|^2=2\int|\psi(y)|^2d\mu(y)/2=\|\psi\|^2$. The same substitution in the inner product proves the adjoint formula. The two images are disjoint, giving the cross terms zero. For $x$ in the $i$th cylinder, $f_i(Tx)=x$, hence $S_iS_i^*\varphi=\mathbf1_{f_i(\Z_2)}\varphi$. Summing the two complementary projections yields the identity.
+\end{proof}
+\begin{lemma}[Fixed-length matrix units]\label{lem:units}
+For $S_u=S_{u_1}\cdots S_{u_k}$, the operators $E_{uv}=S_u S_v^*$ satisfy
+\begin{equation}\label{eq:units} E_{uv}E_{rs}=\delta_{vr}E_{us},\quad E_{uv}^*=E_{vu},\quad \sum_{|u|=k}E_{uu}=I.
+\end{equation}
+They are linearly independent.
+\end{lemma}
+\begin{proof}
+Successively cancel adjacent factors using Lemma~\ref{lem:iso}; this gives $S_u^*S_v=\delta_{uv}I$ for words of equal length, hence the first two identities. For the last identity, induction gives the depth-$k+1$ sum as
+\[\sum_{|u|=k}S_u\Bigl(\sum_i S_iS_i^*\Bigr)S_u^*=I.\] If $\sum_{u,v}a_{uv}E_{uv}=0$, multiplication on the left by $S_r^*$ and on the right by $S_s$ yields $a_{rs}I=0$. Every coefficient vanishes.
+\end{proof}
+\begin{theorem}[Arithmetic history algebra]\label{thm:algebra}
+For $k\ge1$, the span $\mathcal A_k=\operatorname{span}_{\C}\{E_{uv}:|u|=|v|=k\}$ is a unital $*$-algebra canonically isomorphic, after ordering the words, to $M_{2^k}(\C)$.
+\end{theorem}
+\begin{proof}
+Send the standard matrix unit indexed by $(u,v)$ to $E_{uv}$. Equation~\eqref{eq:units} proves multiplicativity, adjoint preservation and preservation of the identity; linear independence proves injectivity and the definition of the span proves surjectivity.
+\end{proof}
+\begin{corollary}[Nested endpoint algebras]\label{cor:nest}
+The inclusions $\mathcal A_k\subset\mathcal A_{k+1}$ are represented by $X\mapsto X\otimes I_2$ in lexicographic word order. The unitary group of $\mathcal A_k$ is $U(2^k)$.
+\end{corollary}
+\begin{proof}
+Insert $I=\sum_iS_iS_i^*$ between $S_u$ and $S_v^*$ to obtain $E_{uv}=\sum_i E_{ui,vi}$. The isomorphism of Theorem~\ref{thm:algebra} preserves unitarity.
+\end{proof}
+\textbf{Scope.} These are standard Cuntz relations \cite{cuntz}; the fixed-length matrix subalgebra is not the entire infinite operator algebra. The Chan--Paton comparison concerns endpoint labels and their multiplication only. No physical brane, local gauge connection or particle spectrum follows. The inverse branches are defined on $\Z_2$; the positive integer inverse tree does not always branch twice.
+
+\section{Hermitian branch geometry}
+\begin{lemma}[Pauli basis and determinant]\label{lem:pauli}
+The Hermitian part of $M_2(\C)$ has real basis $I,\sigma_1,\sigma_2,\sigma_3$. For $X=tI+x\sigma_1+y\sigma_2+z\sigma_3$, where the coefficients are real,
+\begin{equation}\label{eq:det} X=\begin{pmatrix}t+z&x-iy\\x+iy&t-z\end{pmatrix},\qquad \det X=t^2-x^2-y^2-z^2.
+\end{equation}
+\end{lemma}
+\begin{proof}
+A Hermitian matrix has two real diagonal entries and one arbitrary complex off-diagonal entry, so these four parameters are independent and exhaustive. Direct expansion gives the determinant formula.
+\end{proof}
+\begin{lemma}[Cone and congruence]\label{lem:cone}
+The eigenvalues of $X$ are $t\pm\sqrt{x^2+y^2+z^2}$. The positive-semidefinite cone is $t\ge\sqrt{x^2+y^2+z^2}$. For $L\in SL(2,\C)$, congruence $X\mapsto LXL^*$ preserves the determinant and the cone.
+\end{lemma}
+\begin{proof}
+The characteristic polynomial is $\lambda^2-2t\lambda+\det X$. Apply Lemma~\ref{lem:pauli} and solve. For congruence, $\det(LXL^*)=|\det L|^2\det X=\det X$. The quadratic expression $v^*LXL^*v=(L^*v)^*X(L^*v)$ is nonnegative for all $v$ exactly when $X$ is positive semidefinite, since $L^*$ is invertible.
+\end{proof}
+\begin{theorem}[Elementary Lorentzian signature]\label{thm:lorentz}
+The Hermitian part of the depth-one arithmetic algebra is a four-dimensional real quadratic space of signature $(1,3)$ under its determinant. The $SL(2,\C)$ congruence action preserves this form and its future cone.
+\end{theorem}
+\begin{proof}
+Apply Theorem~\ref{thm:algebra} with $k=1$ and Lemma~\ref{lem:pauli}. The matrix of the real quadratic form is $\operatorname{diag}(1,-1,-1,-1)$, so its inertia is $(1,3)$. Lemma~\ref{lem:cone} establishes invariance. The nonzero rank-one positive semidefinite matrices form the nonzero boundary of the future cone; the origin is its apex.
+\end{proof}
+\textbf{Scope.} The determinant is an algebraic quadratic form. Congruence by a general $L$ is not a unital algebra automorphism ($I$ maps to $LL^*$), and need not commute with the Collatz map. The physical identification of coordinates, clock time and the speed of light is not derived.
+
+\section{Affine commutator and the circle limit}
+\begin{lemma}[Rational affine commutator]\label{lem:comm}
+The extensions of $f_0,f_1$ to invertible affine maps of $\Q$ satisfy
+\begin{equation} C=f_0 f_1 f_0^{-1} f_1^{-1},\qquad C(x)=x-\frac13.\end{equation}
+\end{lemma}
+\begin{proof}
+The inverses are $f_0^{-1}(x)=x/2$ and $f_1^{-1}(x)=(3x+1)/2$. Inserting these from right to left gives $2[(2((3x+1)/4)-1)/3]=x-1/3$. The result preserves $\Z_2$ because $3$ is a unit, even though the intermediate rational inverses need not be maps of all of $\Z_2$.
+\end{proof}
+\begin{lemma}[Exact orbit period]\label{lem:period}
+For $N=2^k$, the map $C$ descends to a permutation of $\Z/N\Z$ with a single orbit of length $N$.
+\end{lemma}
+\begin{proof}
+Let $d=-3^{-1}\pmod N$. Then $C^j(x)=x+jd\pmod N$. The congruence $jd\equiv0\pmod N$ is equivalent to $j\equiv0\pmod N$ since $d$ is a unit. The smallest positive period is $N$, and the orbit therefore contains every vertex.
+\end{proof}
+\begin{lemma}[Metric comparison]\label{lem:metric}
+Give the cycle in orbit order edge length $a=L/N$ for fixed $L>0$ and $k\ge2$. It embeds isometrically in the geodesic circle $\R/L\Z$, and the Hausdorff distance in that circle is $L/(2N)$.
+\end{lemma}
+\begin{proof}
+The two routes from vertex $j$ to vertex $l$ around the cycle have lengths $a|j-l|$ and $a(N-|j-l|)$. Their minimum equals the geodesic distance of $aj$ and $al$ modulo $L$. The farthest circle points from the embedded vertices are the midpoints of adjacent arcs, a distance $a/2$ away.
+\end{proof}
+\begin{theorem}[Arithmetic circle continuum]\label{thm:circle}
+The rescaled commutator graphs converge in Gromov--Hausdorff distance to the circle of circumference $L$, with $d_{\rm GH}\le L/(2\cdot2^k)$.
+\end{theorem}
+\begin{proof}
+Lemmas~\ref{lem:comm} and \ref{lem:period} produce a cycle on $N=2^k$ vertices. Lemma~\ref{lem:metric} gives a common metric space and a Hausdorff bound. The Gromov--Hausdorff distance is the infimum of such bounds over isometric embeddings, proving the estimate and convergence.
+\end{proof}
+\begin{corollary}[Odd-multiplier universality]\label{cor:univ}
+Replacing $3$ by any nonzero odd integer $q$ in the odd branch yields the commutator translation $-1/q$ and an isomorphic finite cycle for each $k$. The history algebra of Theorem~\ref{thm:algebra} and the circle limit are unchanged up to isomorphism.
+\end{corollary}
+\begin{proof}
+The substitutions in Lemmas~\ref{lem:cyl} and \ref{lem:comm} use only that $q$ is a $2$-adic unit; the commutator evaluates to $x-1/q$. Lemma~\ref{lem:period} still applies. Ordering each cycle along its orbit identifies the two metric graphs, and the argument for the history algebra is identical.
+\end{proof}
+\textbf{Scope.} This is a new metric imposed on the commutator graphs at each resolution, not the inverse-limit $2$-adic topology. The arithmetic does not select $L$. For $N=2$, one may retain the two oriented edges as a multigraph. The proof does not select multiplier $3$ over other odd multipliers.
+
+\section{Harmonic spectrum and quantum vacuum energy}
+\begin{lemma}[Fourier spectrum]\label{lem:fourier}
+The graph Laplacian $\Delta_N=2I-P-P^*$, with $P$ the unit shift in orbit order, has eigenvalues
+\begin{equation}\label{eq:lap} \lambda_p=4\sin^2(\pi p/N),\qquad p=0,\dots,N-1.\end{equation}
+\end{lemma}
+\begin{proof}
+The functions $N^{-1/2}e^{2\pi ipj/N}$ are an orthonormal basis by the finite geometric sum. The shift multiplies them by $e^{2\pi ip/N}$ (or its conjugate depending on shift convention). Thus $2-e^{2\pi ip/N}-e^{-2\pi ip/N}=4\sin^2(\pi p/N)$.
+\end{proof}
+\begin{definition}[Chosen harmonic dynamics]
+At spacing $a=L/N$, take one real displacement per vertex, continuous time $t$, linear mass density $\mu_0>0$ and wave speed $c_s>0$. Define
+\begin{equation}\label{eq:action} S_N=\frac{\mu_0a}{2}\int dt\sum_{j=0}^{N-1}\left[\dot X_j^2-\frac{c_s^2}{a^2}(X_{j+1}-X_j)^2\right],\qquad X_N=X_0.\end{equation}
+\end{definition}
+\begin{lemma}[Normal modes]\label{lem:modes}
+The action~\eqref{eq:action} gives $\ddot X=-(c_s/a)^2\Delta_N X$. Its nonzero normal-mode frequencies are $\omega_p=(2c_s/a)|\sin(\pi p/N)|$. For each fixed signed mode $p$, $\omega_p\to2\pi c_s|p|/L$.
+\end{lemma}
+\begin{proof}
+Variation of the kinetic term gives $-\mu_0a\ddot X_j$ after integration by parts. Variation of the two neighboring springs gives $-\mu_0c_s^2(2X_j-X_{j+1}-X_{j-1})/a$. Dividing by $\mu_0a$ yields the equation. Lemma~\ref{lem:fourier} diagonalizes it. The limit follows from $a=L/N$ and $\sin z/z\to1$ at zero; negative signed modes are represented modulo $N$.
+\end{proof}
+\begin{lemma}[Finite oscillator sum]\label{lem:sum}
+For $N\ge2$, $\sum_{p=1}^{N-1}\sin(\pi p/N)=\cot(\pi/(2N))$.
+\end{lemma}
+\begin{proof}
+Set $\theta=\pi/N$ and $z=e^{i\theta}$. Since $z^N=-1$, $\sum_{p=1}^{N-1}z^p=(1+z)/(1-z)=i\cot(\theta/2)$. Taking the imaginary part proves the identity.
+\end{proof}
+\begin{lemma}[Bulk-subtracted asymptotics]\label{lem:asym}
+At fixed $L$,
+\begin{equation}\label{eq:expand} \frac{\hbar c_s}{a}\cot\frac{\pi a}{2L}=\frac{2\hbar c_sL}{\pi a^2}-\frac{\pi\hbar c_s}{6L}-\frac{\pi^3\hbar c_s a^2}{360L^3}+O(a^4).\end{equation}
+\end{lemma}
+\begin{proof}
+Taylor expansions of $\cos u$ and $\sin u$ followed by division give $\cot u=u^{-1}-u/3-u^3/45+O(u^5)$ near $u=0$. Substitute $u=\pi a/(2L)$ and multiply by $\hbar c_s/a$.
+\end{proof}
+\begin{theorem}[Arithmetic harmonic Casimir energy]\label{thm:casimir}
+For the harmonic model~\eqref{eq:action}, the oscillator vacuum energy, excluding the translational free-particle zero mode, is
+\begin{equation} E_0(N)=\frac{\hbar c_s}{a}\cot\frac{\pi}{2N}.\end{equation}
+After subtracting the specified extensive bulk term, the continuum finite energy is
+\begin{equation}\boxed{\lim_{N\to\infty}\left(E_0(N)-\frac{2\hbar c_s L}{\pi a^2}\right)=-\frac{\pi\hbar c_s}{6L}.}\end{equation}
+\end{theorem}
+\begin{proof}
+The real symmetric Laplacian has $N$ real normal modes counted with multiplicity; the complex Fourier basis in Lemma~\ref{lem:fourier} is just a diagonalization with the same eigenvalue multiplicities. After quantization, every nonzero oscillator contributes $\hbar\omega_p/2$. The $p=0$ mode is a free center-of-mass coordinate rather than an oscillator, so contributes no oscillator zero-point term. Lemmas~\ref{lem:modes} and \ref{lem:sum} give the finite expression. Lemma~\ref{lem:asym} gives the claimed limit.
+\end{proof}
+\begin{corollary}[Free-end open chain]\label{cor:open}
+Cut one edge of the cycle and use $N$ sites with free ends and the length convention $L=Na$. The oscillator energy is $\hbar c_s[\cot(\pi/(4N))-1]/(2a)$. Subtracting $2\hbar c_sL/(\pi a^2)-\hbar c_s/(2a)$ leaves the limit $-\pi\hbar c_s/(24L)$.
+\end{corollary}
+\begin{proof}
+For the free-end path Laplacian, use $v_j=\cos(\theta(j+1/2))$ with $j=0,\ldots,N-1$ and $\theta=\pi p/N$. The ghost endpoint values satisfy $v_{-1}=v_0$, $v_N=v_{N-1}$, so the interior difference expression also yields the free-end equations. Each eigenvalue is $2-2\cos\theta$; the $N$ eigenvalues are distinct for $p=0,\ldots,N-1$, giving a full basis. The same oscillator calculation now contains $\sum_{p=1}^{N-1}\sin(\pi p/(2N))$. Apply Lemma~\ref{lem:sum} with $2N$ sites, pair equal terms at $p$ and $2N-p$, and remove the middle term $1$. The sum is $[\cot(\pi/(4N))-1]/2$. Expanding as in Lemma~\ref{lem:asym} yields the bulk and boundary terms and the stated limit.
+\end{proof}
+\textbf{Scope.} The harmonic action, real time, length and physical coefficients are assumed. The Casimir subtraction is explicit; it does not determine the absolute gravitational vacuum energy. Free oscillator kinematics alone does not establish a consistent string worldsheet, constraints, anomaly cancellation or string tension.
+
+\section{Generalized D-brane intersection obstruction}
+Throughout this section, let $\mathcal T=\R^6/\Z^6$, with unit-period coordinates in the order $(x_1,y_1,x_2,y_2,x_3,y_3)$. Put $D_1=3,D_2=37,D_3=137$ and $z_i=x_i+i\sqrt{D_i}y_i$. Fix a common scale $R>0$ and the flat Calabi--Yau structure
+\begin{align}\label{eq:metric} g&=R^2\sum_i(dx_i^2+D_i\,dy_i^2),\\
+\omega&=R^2\sum_i\sqrt{D_i}\,dx_i\wedge dy_i,\qquad \Omega_R=R^3\,dz_1\wedge dz_2\wedge dz_3.
+\end{align}
+The factor $R^3$ normalizes the real calibration with respect to $g$. For a compact oriented boundaryless phase-zero special Lagrangian three-dimensional submanifold $\Sigma$, the conditions are $\omega|_\Sigma=0$, $\operatorname{Im}\Omega_R|_\Sigma=0$, and $\operatorname{Re}\Omega_R|_\Sigma=\operatorname{vol}_\Sigma$ \cite{harvey}. The argument below uses only the first two vanishing conditions and the integral fundamental class; it also applies to integral cycles for which these integrated constraints hold.
+
+\begin{lemma}[Multiquadratic independence]\label{lem:rad}
+The eight radical products
+\begin{equation}1,\sqrt3,\sqrt{37},\sqrt{137},\sqrt{111},\sqrt{411},\sqrt{5069},\sqrt{15207}\end{equation}
+are linearly independent over $\Q$. In particular, the three single radicals and the four odd products $\sqrt3,\sqrt{37},\sqrt{137},\sqrt{15207}$ are each linearly independent sets.
+\end{lemma}
+\begin{proof}
+First $\sqrt{37}\notin\Q(\sqrt3)$: squaring a proposed expression $a+b\sqrt3$ with $a,b\in\Q$ forces $ab=0$; neither $37$ nor $37/3$ is a rational square. Thus $K_0=\Q(\sqrt3,\sqrt{37})$ has degree four, is Galois with the two independent sign changes, and has group $C_2\times C_2$. The three index-two subgroups have fixed fields $\Q(\sqrt3),\Q(\sqrt{37}),\Q(\sqrt{111})$, respectively; these exhaust its quadratic subfields. None is $\Q(\sqrt{137})$, since the ratios of the corresponding positive radicands to $137$ are not rational squares (unique prime factorization). Hence $\sqrt{137}\notin K_0$. Adjoining it doubles the degree to eight. Successive quadratic extensions have bases $\{1,\sqrt{D_i}\}$ over the previous field, so their products form a $\Q$-basis, as claimed.
+\end{proof}
+\begin{lemma}[Integral exterior basis]\label{lem:exterior}
+$H_3(\mathcal T;\Z)$ is free of rank $20$, with basis the oriented coordinate three-tori. The corresponding wedge products of three coordinate one-forms give the dual integral cohomology basis. Twelve basis cycles use both directions from one of the two-tori; the other eight select one direction from each two-torus.
+\end{lemma}
+\begin{proof}
+Each circle has integral homology $\Z$ in degrees zero and one and zero otherwise. The integral K\"unneth theorem for their sixfold product has no torsion terms and gives one generator for every three-element subset of the six coordinate circles, hence $\binom63=20$. The dual coordinate one-forms have unit period; their wedge integrates to $1$ on the matching oriented coordinate subtorus and to $0$ on any other. A triple using both directions of a torus is obtained by choosing that torus (three options) and one of the other four directions, giving twelve. Triples with no repeated torus choose one of two directions independently in each, giving eight.
+\end{proof}
+\begin{lemma}[Lagrangian period constraint]\label{lem:lag}
+If $\omega|_\Sigma=0$, every coordinate homology coefficient involving both directions of a single two-torus vanishes.
+\end{lemma}
+\begin{proof}
+Let $\alpha$ be any of the six coordinate one-forms. Pullback commutes with wedge products, so
+\begin{equation}\label{eq:lag}0=R^{-2}\int_\Sigma\omega\wedge\alpha=\sum_{i=1}^3\sqrt{D_i}\int_\Sigma dx_i\wedge dy_i\wedge\alpha.\end{equation}
+The three integrals on the right are integers by Lemma~\ref{lem:exterior} (possibly zero when a direction is repeated). Lemma~\ref{lem:rad} forces each integer to vanish separately. Vary $\alpha$ over the six directions to eliminate exactly the twelve coordinate coefficients identified in Lemma~\ref{lem:exterior}. The remaining eight coordinate triple coefficients are unrestricted by these integrated equations alone.
+\end{proof}
+\begin{lemma}[Calibration parity constraint]\label{lem:phase}
+Let $c_{\epsilon_1\epsilon_2\epsilon_3}$ denote the remaining eight integer coefficients, with $\epsilon_i=0$ for $x_i$ and $\epsilon_i=1$ for $y_i$. If in addition $\operatorname{Im}\Omega_R|_\Sigma=0$, then $c_{100}=c_{010}=c_{001}=c_{111}=0$.
+\end{lemma}
+\begin{proof}
+Expand the imaginary part of the product $\prod_i(dx_i+i\sqrt{D_i}\,dy_i)$ in torus order. Integrating and dividing by $R^3$ gives
+\begin{equation}\label{eq:phase}0=\sqrt3\,c_{100}+\sqrt{37}\,c_{010}+\sqrt{137}\,c_{001}-\sqrt{15207}\,c_{111}.\end{equation}
+The minus sign arises from $i^3=-i$. All four periods are integral, and the four radicals are linearly independent by Lemma~\ref{lem:rad}. Each coefficient vanishes. The four remaining coefficients have even $y$-parity.
+\end{proof}
+\begin{lemma}[Complementary-coordinate intersection]\label{lem:pair}
+For two oriented coordinate three-tori, the homological intersection pairing is zero unless their three coordinate directions are disjoint (hence complementary). In the complementary case its absolute value is one. The subgroup
+\begin{equation}\label{eq:W} W=\operatorname{span}_{\Z}\{xxx,xyy,yxy,yyx\}\end{equation}
+is primitive and isotropic of rank four.
+\end{lemma}
+\begin{proof}
+Here each letter specifies the direction on the corresponding torus in order. If two cycles share a coordinate direction, translate one in a direction omitted by both, so their supports become disjoint; translation acts trivially on homology. If the two triples are complementary, their subtori meet transversely in one point and the sign is determined by orientation. Equivalently, their intersection matrix in the exterior basis is the signed complementary-index permutation matrix; skew-symmetry follows from $(-1)^{3\cdot3}=-1$. For the four displayed generators, complementation flips all three bits and therefore changes even parity to odd parity. No two generators are complementary. All their pairings vanish and bilinearity makes $W$ isotropic. Since $W$ is spanned by four elements of an integral basis, it has rank four and the quotient $H_3/W$ is free; this is primitivity.
+\end{proof}
+\begin{theorem}[Arithmetic special Lagrangian chirality obstruction]\label{thm:brane}
+In the geometry~\eqref{eq:metric}, every compact oriented boundaryless phase-zero special Lagrangian three-cycle has class in the primitive rank-four subgroup $W$ of~\eqref{eq:W}. Thus for any two such cycles $\Sigma_a,\Sigma_b$,
+\begin{equation}\boxed{[\Sigma_a]\cdot[\Sigma_b]=0.}\end{equation}
+This holds without any factorization hypothesis on the cycles.
+\end{theorem}
+\begin{proof}
+By Lemma~\ref{lem:exterior}, the fundamental class has twenty integral coordinates. Lemma~\ref{lem:lag} eliminates twelve of these using the Lagrangian condition. Lemma~\ref{lem:phase} eliminates four of the remaining eight using phase-zero calibration. The class therefore lies in $W$. Lemma~\ref{lem:pair} proves the claimed pairing and subgroup properties. These are necessary conditions on homology and do not require a factorized geometric representative.
+\end{proof}
+\begin{corollary}[Nonvacuity and sharpness of the subgroup]\label{cor:sharp}
+The subgroup generated by classes of compact phase-zero special Lagrangian cycles is exactly $W$. This is a statement about the generated subgroup, not existence of a connected calibrated representative for every class in $W$.
+\end{corollary}
+\begin{proof}
+The four coordinate subtori in~\eqref{eq:W} have one tangent direction from each two-torus, so $\omega$ restricts to zero. On each, $\Omega_R$ restricts to a nonzero real volume form because the number of $y$-directions is even. Its magnitude equals the metric volume: the factor for each $x_i$ is $R$, and for each $y_i$ is $R\sqrt{D_i}$. Orient each subtorus by the positive real restriction. Each is then phase-zero special Lagrangian, representing a generator up to sign. They generate $W$, while Theorem~\ref{thm:brane} proves the opposite inclusion.
+\end{proof}
+\begin{corollary}[Factorized wrapping classification]\label{cor:factor}
+For a nondegenerate factorized cycle specified by nonzero integer pairs $(n_i,m_i)$, the phase-real condition $\operatorname{Im}\prod_i(n_i+i\sqrt{D_i}m_i)=0$ forces each pair onto a coordinate axis and the number of imaginary-axis factors to be even. Positive real calibration further restricts orientation.
+\end{corollary}
+\begin{proof}
+The four odd monomials $m_1n_2n_3$, $n_1m_2n_3$, $n_1n_2m_3$, $m_1m_2m_3$ vanish separately by Lemma~\ref{lem:rad}. If any pair has both entries nonzero, choose a nonzero entry from each of the other two pairs. Of the two choices in the mixed pair, exactly one produces odd parity, contradicting vanishing of that monomial. Hence every pair is axial. The unique nonzero monomial must have even parity; conversely even parity yields a nonzero real product, whose sign determines whether the chosen orientation has phase zero.
+\end{proof}
+
+\textbf{Physical consequence and limits.} In ordinary intersecting bulk D6-brane models, the oriented intersection number counts net chiral matter multiplicity \cite{blumen}. Theorem~\ref{thm:brane} therefore excludes net chirality from intersections between the specified phase-zero bulk cycles. It does not exclude individual intersections of opposite signs or vectorlike pairs. It neither covers all string compactifications nor proves that all cycles in $W$ have connected calibrated representatives. The product geometry, specified periods, common $R$, phase zero and integral homology are essential hypotheses. More generally, the argument still works for symplectic coefficients $a_i>0$ in $\omega=\sum_i a_i dx_i\wedge dy_i$ if they are rationally independent and the same imaginary-period constraint holds, but this independence is not automatic for arbitrary K\"ahler moduli. Orientifold and orbifold sectors, fractional branes, and generalized fluxed branes are not addressed by this calculation.
+
+\section{Verification and scope of the results}
+The v2.1R verification engine was rerun from the existing source. Its output matched the archived output byte for byte. The independent finite checks corroborate the proofs; they are not the source of their universal validity. The following table records exact computations and high-precision evaluations. No originality or priority search beyond the original paper's limited background review is claimed.
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}p{.46\linewidth}X@{}}\toprule
+Audit & Result \\\midrule
+Finite parity cylinders & All words at depths 1--10 distinct \\
+Hermitian determinant and general commutator & Exact symbolic identities \\
+Cycle permutations & $q=3,5,7,9$; depths 1--12 \\
+Integral homology intersection matrix & $20\times20$ skew matrix, determinant $1$ \\
+Lagrangian constraint rank & $12$ \\
+Combined constraint rank & $16$; kernel rank $4$ \\
+Restricted pairing on kernel & $B^TJB=0_{4\times4}$ exactly \\
+Signed primitive wrapping triples & $4096$ checked; $32$ phase-real, $16$ phase-positive \\
+Closed and open finite energy sums & Agreement within $10^{-60}$ at tested sizes \\\bottomrule
+\end{tabularx}
+\end{center}
+The homology check uses $J$ for the signed exterior pairing matrix in coordinate order, and $B$ for the $20\times4$ matrix of surviving coordinate generators. Since the sixteen constraints eliminate distinct coordinate coefficients, the integer kernel is exactly the displayed primitive subgroup, not merely its rational span.
+
+\begin{center}\small
+\begin{tabular}{r rr}\toprule
+Sites $N$ & Closed finite energy & Open finite energy\\\midrule
+4 & $-0.529062108389$ & $-0.131237373630$\\
+8 & $-0.524949494518$ & $-0.130983881090$\\
+16 & $-0.523935524359$ & $-0.130920726203$\\
+64 & $-0.523619804282$ & $-0.130901008136$\\
+256 & $-0.523600089820$ & $-0.130899776038$\\
+1024 & $-0.523598857737$ & $-0.130899699033$\\\midrule
+Limit & $-0.523598775598$ & $-0.130899693900$\\\bottomrule
+\end{tabular}
+\end{center}
+\textit{Numerical conventions:} $\hbar=c_s=L=1$. The closed energy subtracts the bulk term only; the open energy subtracts both bulk and boundary terms. Values are rounded from the 70-digit audit; the corrected values at $N=4,8$ in v2.1R are retained.
+
+\subsection*{Proof-status ledger}
+\begin{tabularx}{\linewidth}{@{}p{.26\linewidth}X@{}}\toprule
+Proved result & Limitation \\\midrule
+Theorem 1 & Representation on $\Z_2$, not universal positive-integer descent. \\
+Theorem 2 & Lorentzian vector space, not emergent physical spacetime. \\
+Theorem 3 & Rescaled graph metric, not the $2$-adic inverse-limit topology. \\
+Theorem 4 & Chosen harmonic dynamics and subtraction, not absolute cosmological vacuum energy. \\
+Theorem 5 & Exact specified geometry, not a universal no-go theorem for string theory. \\\bottomrule
+\end{tabularx}
+
+\textbf{Conclusion.} The five main theorems are now supported by seventeen explicitly proved lemmas and five corollaries. The first four assemble familiar mathematical structures in an arithmetic representation; the fifth uses integral periods and multiquadratic independence to prove a precise homological obstruction. The generalized claim of emergent physical string theory, the Collatz conjecture, worldsheet supersymmetry, gravitational interactions and a realistic chiral particle spectrum remain open. Independent mathematical peer review is still needed.
+
+\begin{thebibliography}{9}\small
+\bibitem{v21} J. T. Runyan, \emph{Arithmetic Branch Algebras, String Limits and a D-brane Intersection Obstruction}, Collatz--Runyan Framework v2.1R, corrected proof edition, 25 November 2026 (preceding manuscript and computational audit).
+\bibitem{bernstein} D. J. Bernstein and J. C. Lagarias, ``The $3x+1$ conjugacy map,'' \emph{Canadian Journal of Mathematics} 48 (1996), 1154--1169. \href{https://doi.org/10.4153/CJM-1996-060-x}{doi:10.4153/CJM-1996-060-x}.
+\bibitem{cuntz} J. Cuntz, ``Simple $C^*$-algebras generated by isometries,'' \emph{Communications in Mathematical Physics} 57 (1977), 173--185. \href{https://inspirehep.net/literature/126606}{Bibliographic record}.
+\bibitem{harvey} R. Harvey and H. B. Lawson Jr., ``Calibrated geometries,'' \emph{Acta Mathematica} 148 (1982), 47--157. \href{https://doi.org/10.1007/BF02392726}{doi:10.1007/BF02392726}.
+\bibitem{blumen} R. Blumenhagen, M. Cveti\v c, P. Langacker and G. Shiu, ``Toward realistic intersecting D-brane models,'' \emph{Annual Review of Nuclear and Particle Science} 55 (2005), 71--139. \href{https://doi.org/10.1146/annurev.nucl.55.090704.151541}{doi:10.1146/annurev.nucl.55.090704.151541}.
+\end{thebibliography}
+\hrule\smallskip\small\textit{Provenance:} Expanded from the v2.1R manuscript and its verification archive. Proof organization, additional supporting arguments and typesetting assisted by ChatGPT. Prepared for author review; not peer reviewed. The original v2.1R files are unchanged.
+\end{document}

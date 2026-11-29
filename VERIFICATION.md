@@ -10,6 +10,12 @@ Date: 2026-11-28
 - Unexpected axiom dependencies: zero
 - sorryAx dependencies among audited declarations: zero
 
+## v2.7.1 preservation candidate — fresh local reproduction
+
+On November 28, 2026, the Windows Lean 4.19.0 audit reported 64/64 proof-bearing modules, 1,056 distinct theorem axiom reports, successful unified import and zero unexpected axioms. The existing comparison utility reproduced all module source identities, theorem names and individual axiom dependencies, and reported agreement with the archived v2.7 inventory. This is a fresh reproduction of the existing mathematical scope, not an increase in verified results.
+
+The archived v2.7 evidence remains unchanged. See [preservation checkpoint](Documentation/Preservation/README.md) for the scope of the archival update.
+
 ## Pinned verification environment
 
 - Lean: 4.19.0
@@ -84,5 +90,4 @@ The v2.7 GitHub Actions workflow is intended to reproduce
 the local unified audit on Linux and compare its complete
 declaration inventory with the archived local evidence.
 
-A successful local audit is recorded here. The clean-checkout
-automated audit remains pending.
+Both original and fresh local audit results are recorded here. The v2.7.1 candidate clean-checkout automated audit is pending.
