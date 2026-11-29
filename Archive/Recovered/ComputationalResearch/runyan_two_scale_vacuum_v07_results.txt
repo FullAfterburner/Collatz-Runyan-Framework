@@ -1,0 +1,17 @@
+Symbolic derivative, stationary Hessian, canonical normalization and double-log checks passed.
+Inputs: v,mh,mW,mZ,mt,mX= 246.22 125.25 80.377 91.1876 172.5 500.0
+Reduced Planck mass (matching input): 2.43547425564e+18 GeV
+Q= 52578738649.1 GeV^4; negative Jordan GW vacuum contribution: -41619844.0184 GeV^4
+Vacuum tuning fraction dark/|V|: 6.24702004854e-55
+zeta, w, lambda_H, lambda_HS, lambda_S, lambda_XS, flat-direction m^2 (no gravity)
+0.01 2.43547425564e+19 0.129383477431 -1.32238643935e-35 1.3515681675e-69 4.21476070406e-34 1.1226731717e-30
+1.0 2.43547425564e+18 0.129383477431 -1.32238643935e-33 1.3515681675e-65 4.21476070406e-32 1.1226731717e-28
+  B: 2.36589938378e-66 c: 1.0 radial Einstein mass at fixed angular direction: 4.00477067597e-15 GeV
+  tuned additive Jordan rho0: 41619844.0184 GeV^4; fractional excess: 6.24702004854e-55
+  x_min-1: 1.56175501214e-55 U_min: 2.6e-47 GeV^4
+  dimensionless observed vacuum / reduced Planck^4: 7.38991044166e-121
+  if fixed Einstein-frame potential is shifted by dark, the required shift is an independent parameter.
+  shared X-loop mixed quartic beta for lambda_XH=0.1: 5.3380567913e-35 ratio to |portal|: 0.0403668446111
+100.0 2.43547425564e+17 0.129383477431 -1.32238643935e-31 1.3515681675e-61 4.21476070406e-30 1.1226731717e-26
+No additive Jordan constant: for B>0 the Einstein potential is monotonic, no finite radial stationary point.
+All checks passed. Matching uses observed G and electroweak masses; no absolute prediction. Angular shifts, running F, graviton loops and higher operators excluded.

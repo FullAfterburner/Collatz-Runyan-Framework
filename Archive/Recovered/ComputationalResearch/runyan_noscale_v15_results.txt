@@ -1,0 +1,43 @@
+Exact local stationary-point and Hessian identities passed.
+Canonical scalar mass squares / gravitino mass squared: 12 alpha (1+gamma) - 2 gamma
+Exact no-scale matter potential identity passed.
+D 3 j0 54000.0 normalized derivative (1.0 + 0.0j)
+ modular G residual 1.9959187e-110
+ gamma 0.0 V/g^2 9.31428715002e-110 mass^2/g^2 1.4142135623731 1.4142135623731
+ normalized W polynomial coefficients (1.0 + 0.0j) (-3.1401767057685 + 0.0j) (24.654526581181 + 0.0j) (-232.31065618329 + 0.0j)
+ modular G residual 2.3285718e-110
+ gamma 0.01 V/g^2 0.03 mass^2/g^2 1.4083556979968 1.4083556979968
+ normalized W polynomial coefficients (1.0 + 0.0j) (-3.1488154167526 + 0.0j) (24.725964741733 + 0.0j) (-232.99425432474 + 0.0j)
+ normalized mass polynomial coefficients (1.0 + 0.0j) (-1.0467255685895 + 0.0j)
+ matter gamma 0.0 fermion/g 5.29705854078 scalar/g 5.29705854078 5.29705854078
+ matter gamma 0.0 fermion/g 25.2970585408 scalar/g 25.2970585408 25.2970585408
+ matter gamma 0.01 fermion/g 5.29705854078 scalar/g 5.30143835133 5.29645256525
+ matter gamma 0.01 fermion/g 25.2970585408 scalar/g 25.2999474598 25.2949599756
+D 37 j0 39660184000219904.0 normalized derivative (1.0 + 0.0j)
+ modular G residual 2.07513e-105
+ gamma 0.0 V/g^2 5.25591917751e-109 mass^2/g^2 1.4142135623731 1.4142135623731
+ normalized W polynomial coefficients (1.0 + 0.0j) (-11.032910810243 + 0.0j) (304.31280236692 + 0.0j) (-10072.368020788 + 0.0j)
+ modular G residual 2.0773023e-105
+ gamma 0.01 V/g^2 0.03 mass^2/g^2 1.4083556979968 1.4083556979968
+ normalized W polynomial coefficients (1.0 + 0.0j) (-11.041549521227 + 0.0j) (304.5887576261 + 0.0j) (-10082.159895356 + 0.0j)
+ normalized mass polynomial coefficients (1.0 + 0.0j) (-3.6776369367475 + 0.0j)
+ matter gamma 0.0 fermion/g 5.29705854078 scalar/g 5.29705854078 5.29705854078
+ matter gamma 0.0 fermion/g 25.2970585408 scalar/g 25.2970585408 25.2970585408
+ matter gamma 0.01 fermion/g 5.29705854078 scalar/g 5.30143835133 5.29645256525
+ matter gamma 0.01 fermion/g 25.2970585408 scalar/g 25.2999474598 25.2949599756
+D 137 j0 8.69423898915355807e+31 normalized derivative (1.0 + 0.0j)
+ modular G residual 8.0130679e-96
+ gamma 0.0 V/g^2 2.93067392113e-108 mass^2/g^2 1.4142135623731 1.4142135623731
+ normalized W polynomial coefficients (1.0 + 0.0j) (-21.229977256616 + 0.0j) (1126.779835791 + 0.0j) (-71764.53086117 + 0.0j)
+ modular G residual 8.013355e-96
+ gamma 0.01 V/g^2 0.03 mass^2/g^2 1.4083556979968 1.4083556979968
+ normalized W polynomial coefficients (1.0 + 0.0j) (-21.2386159676 + 0.0j) (1127.32005958 + 0.0j) (-71801.760700365 + 0.0j)
+ normalized mass polynomial coefficients (1.0 + 0.0j) (-7.0766590855385 + 0.0j)
+ matter gamma 0.0 fermion/g 5.29705854078 scalar/g 5.29705854078 5.29705854078
+ matter gamma 0.0 fermion/g 25.2970585408 scalar/g 25.2970585408 25.2970585408
+ matter gamma 0.01 fermion/g 5.29705854078 scalar/g 5.30143835133 5.29645256525
+ matter gamma 0.01 fermion/g 25.2970585408 scalar/g 25.2999474598 25.2949599756
+Str m^2/g^2 at fourth moment cancellation: -4 + 2*sqrt(2)
+Str m^4/g^4: 288*alpha**2 - 4
+Equal-subtraction flat-space CW diagnostic at fourth moment cancellation, V/g^4: 0.00219470289914634
+All assertions passed. Classical local benchmark only; no full quantum gravity calculation.

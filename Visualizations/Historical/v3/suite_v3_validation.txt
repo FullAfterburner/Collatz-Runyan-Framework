@@ -1,0 +1,9 @@
+Views: 38; prior: 22; new: 16
+New: ['higgs', 'higgsstability', 'weylvac', 'spin2', 'poles', 'gw', 'helicity', 'scattering', 'cuts', 'soft', 'sugra', 'sequester', 'modstability', 'moments', 'repair', 'repairzoom']
+Higgs threshold: 315.603435843809
+q=.01 poles: [1.04398283175348, 2.266424634400114]
+Metric sampled extrema (D, original min, repaired min, repaired max):
+(3, -1447.512733783083, 0.9997760113940602, 1.0001796309555033)
+(37, -8431738685726628.0, 0.9996323713206716, 1.0002527493218698)
+(137, -1.6365016144522983e+33, 0.9991898494092066, 1.000631901130985)
+All numeric assertions passed. No global certification for r=.015.

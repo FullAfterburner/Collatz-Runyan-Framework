@@ -1,0 +1,18 @@
+Pell D, trace, projective mod 3: 3 4 (1, 0, 2, 1)
+Pell D, trace, projective mod 3: 37 146 (1, 0, 0, 1)
+Pell D, trace, projective mod 3: 137 12166146 (0, 1, 2, 0)
+Projective group size: 12
+At i: F/f=(1,1,1), A/f=sqrt(3), B/f=-sqrt(3)
+Exact residual block:
+Matrix([[a - b/2 + 3*k, -sqrt(3)*b/2, 0], [-sqrt(3)*b/2, -a + b/2 + 3*k, 0], [0, 0, a + b]])
+Coupling ratios g/g1: [1, sqrt(3)*(-sqrt(555) - 21)/30, sqrt(185)/5] [1.0, -2.5725826161717587, 2.7202941017470885]
+Dimensionless masses: [5.297058540778354, 25.297058540778355, 30.558437978779494]
+Solar/atmospheric splitting ratio, exact embedding: 0.6755462957209319
+Orientation-independent lower bound (normal ordering, same pair): -46800/67201 + 18060*sqrt(26)/67201 0.673922894234992
+Complex-coupling lower bound matching only pair singular values: 0.46782099629878215
+tau=i sqrt(1): rank=3; B/A=-1+0j
+tau=i sqrt(3): rank=3; B/A=-0.317480210394+0j
+tau=i sqrt(37): rank=3; B/A=-3.51881421557e-05+0j
+tau=i sqrt(137): rank=3; B/A=-2.70876120847e-10+0j
+Numerical weight-four reconstruction: passed
+No experimental inputs used. Fixed i, residual basis and matching rule are additional hypotheses.

@@ -1,0 +1,22 @@
+COLLATZ-RUNYAN NEUTRINO VALIDATION — conditional tests, not a CFT-derived particle model
+Benchmark: NuFIT 6.1 (Nov 2025), IC23 without SK-atm, normal ordering
+P=0.790598290598; smaller sin^2 theta=0.271197842339; theta=31.383686967 deg
+Complementary angle=58.616313033 deg
+Direct isolated solar angle: both branches outside 3sigma = True
+Direct isolated reactor angle: both branches outside 3sigma = True
+Direct isolated atmospheric angle: both branches outside 3sigma = True
+m2/m1 = 4.775680379221; m1^2 / solar splitting = 0.045856576135
+Legacy scale S=114: masses=(1.8586170318520543, 8.876160891501177, 50.243949459323865); solar=75.331774901; atmospheric input=2521.0
+Legacy scale S=243: masses=(0.8719437927207169, 4.164124862679564, 50.21713139933089); solar=16.579649894; atmospheric input=2521.0
+Conditional normal-ordering prediction: solar and atmospheric inputs, original eigenvalue ratio retained
+M0=0.350966203327; equivalent 40/M0=113.971087873
+masses= (1.8590885248598907, 8.87841259140764, 50.24396690293538)
+Using measured mixing angles: sum, beta mass, Majorana effective mass min/max = (60.98146801920291, 9.105180839820026, 0.2939049047682252, 5.066083123391097)
+Using original solar angle with measured reactor angle (excluded direct identification): (60.98146801920291, 8.951758589303532, 0, 4.808077442678382)
+Inverted ordering with original pair assigned m1,m2 is impossible at this calibration: m1^2 < |atmospheric splitting|.
+Mass ranges over independent 3sigma benchmark intervals (not joint confidence intervals):
+1 1.821587727533467 1.8940327217370654
+2 8.69932076941071 9.045294906801587
+3 49.57134436193052 50.94690726580967
+sum mass range: 60.092252858874694 61.88623489434832
+All algebraic assertions passed. No independent CFT-to-spacetime mass or flavor map established.

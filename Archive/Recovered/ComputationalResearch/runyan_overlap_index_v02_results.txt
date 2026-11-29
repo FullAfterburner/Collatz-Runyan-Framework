@@ -1,0 +1,6 @@
+Gamma5 convention index = n_plus - n_minus; overall sign orientation-dependent.
+N=4 flux=(1,1) dim=1024 Wilson gap=0.619207326 index=-1 zero modes (+,-)=(0,1) GW max entry residual=4.666e-13
+N=4 flux=(1,-1) dim=1024 Wilson gap=0.619207326 index=1 zero modes (+,-)=(1,0) GW max entry residual=5.826e-14
+N=4 flux=(1,0) dim=1024 Wilson gap=0.798692915 index=0 zero modes (+,-)=(1,1) GW max entry residual=2.844e-14
+N=5 flux=(1,1) dim=2500 Wilson gap=0.753493941 index=-1 zero modes (+,-)=(0,1) GW max entry residual=2.629e-13
+All finite-lattice checks passed. Index magnitude equals |n12*n34| for tested sectors. No full chiral gauge theory inferred.

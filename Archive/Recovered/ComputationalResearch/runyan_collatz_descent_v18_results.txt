@@ -1,0 +1,40 @@
+EXACT DESCENT CERTIFICATE TREE
+k, survivor_classes, fraction, new_certificates, finite_exceptions
+1 1 0.500000000000 1 0
+2 1 0.250000000000 1 0
+3 2 0.250000000000 0 0
+4 3 0.187500000000 1 0
+5 4 0.125000000000 2 0
+10 64 0.062500000000 12 0
+15 1295 0.039520263672 173 0
+20 27328 0.026062011719 2652 0
+prefix certificates: 4404 exception seeds: 0 unique: 0
+all finite exceptions descended: 0
+smallest positive unresolved residue representative >1: 27
+seed 27 actual shortcut first descent: 59
+Bernoulli seed actual shortcut first descent: 8
+DP depth 30 survivors 12771274 fraction 0.01189417578279972
+DP depth 50 survivors 3734259929440 fraction 0.0033166890828795204
+DP depth 100 survivors 302560669500543257546172187 fraction 0.00023867828362647393
+DP depth 200 survivors 4917911213247274697935031643998322726370567793471092895 fraction 3.0604236615202414e-06
+DP depth 500 survivors 87021278249897937515360373875149190908779415905852926972014983380008739148197078965285084410585905422749739380641259471228380960815303168471 fraction 2.6584446732383043e-11
+
+CRT COMPATIBILITY
+CRT lifts checked: 13824
+
+3-ADIC RANDOM OPERATOR
+3-adic modulus 3 exact rank-one power 1 stationary mod3 ['0', '1/3', '2/3']
+3-adic modulus 9 exact rank-one power 2 stationary mod3 ['0', '1/3', '2/3']
+3-adic modulus 27 exact rank-one power 3 stationary mod3 ['0', '1/3', '2/3']
+tilt 0 spectral radius 1.0
+tilt 0.4380326592822026 spectral radius 0.946504576832584
+tilt 0.5 spectral radius 0.9472900418764618
+tilt 1 spectral radius 1.0
+random-model contraction factor at n>=3, q=1/2: 0.998531379041968
+
+ALL-ODD OBSTRUCTION
+1 seed 863 last 1295
+5 seed 13823 last 104975
+10 seed 442367 last 25509167
+20 seed 452984831 last 1506290861231
+All implemented assertions passed.

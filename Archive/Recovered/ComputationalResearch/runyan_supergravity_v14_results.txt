@@ -1,0 +1,15 @@
+Hidden canonically normalized mass squares / gravitino mass squared: Matrix([[2*sqrt(3), 0], [0, 4 - 2*sqrt(3)]])
+dV/db /(m32^2 Mp^2): -2*sqrt(3)
+Kahler metric exponent c, holomorphic mass slope k: 0.0 0.0
+fermion mass, two scalar masses: 0.05297058540778354 0.06427818981522328 0.0572719839971055
+fermion mass, two scalar masses: 0.2529705854077835 0.2587037205059526 0.2507202009401943
+Kahler metric exponent c, holomorphic mass slope k: 0.333333333333 0.333333333333
+fermion mass, two scalar masses: 0.05297058540778354 0.05297058540778354 0.05297058540778354
+fermion mass, two scalar masses: 0.2529705854077835 0.2529705854077835 0.2529705854077835
+canonical full physical Str m^2: 8*g**2
+canonical full physical Str m^4: -4*g**2*(-6012*M**2 + 2672*sqrt(3)*M**2 - 11*g**2 + 4*sqrt(3)*g**2)
+sequestered spectator full physical Str m^4: g**4*(36 - 16*sqrt(3))
+b shift for rho observed (linear): -1.2658574264705985923e-90
+example positive vacuum b-b0=-0.0001, z, V/(g0^2 Mp^2): 0.7319775905240263 0.0003463669558585156
+hidden only Str m^4/(32pi^2), g=1 TeV [GeV^4]: 26239612621.85716
+All assertions passed.

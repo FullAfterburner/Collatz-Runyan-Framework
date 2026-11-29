@@ -1,0 +1,37 @@
+Cross-audit rerun verification: all ten Phase II engines
+Original published local results compared byte for byte.
+No published files modified.
+
+runyan_four_graviton_v11: exit 0, exact output match True
+  script sha256: 9e7a09c98139467c578db8789a0aabf12b2d0428a6d5c30b8f02baed709e4129
+  output sha256: 7472675dc6b383d3cf4a596f1d32fed6a292d031d93ec54ceb3058316dce15aa
+runyan_graviton_v08: exit 0, exact output match True
+  script sha256: 2bce6a6d93e590ffd6598114965540f544ac1c5df5ab262631e253afbf74528f
+  output sha256: ee5ee0311b9b7141cb92b9edf657df4a6f9a849028529e8cd304fc12bbdeb77d
+runyan_higgs_portal_v06: exit 0, exact output match True
+  script sha256: db7e987c3cc660cb2f29f94a1910410a3351c0aaabcf146b78b3416aaf153648
+  output sha256: 82db0ea68c9872a84cfeccd22d5b56636676979c892b699812b955d484b0d484
+runyan_noscale_v15: exit 0, exact output match True
+  script sha256: a055e0b50609846094b787d09b1f379dd870fa1170a8703f2a9acd0b75abdb48
+  output sha256: a09270148edb471153ff3fdb122a86df07ebe0356981395262e68aabc7cf4279
+runyan_soft_uv_v13: exit 0, exact output match True
+  script sha256: 84326f086a6101a0f4da1331cffd354d5d537a4d4d835cafabebc76bad0cf4f0
+  output sha256: aa654455416b3433337e12aed39cd60b8bc4a734effe54d9e5e3a79cf1750057
+runyan_spin2_v09: exit 0, exact output match True
+  script sha256: 3874a0572014bdca1e2d6d743c84c767f84ae1d6f36889e59c2991e0866d095c
+  output sha256: 21f8a85b57548761d2003a5ec095f85cab8a4c8ea8f0d61c07d9373cd9611450
+runyan_supergravity_v14: exit 0, exact output match True
+  script sha256: 0fac2bcc026f13cbc82c1af91e31adf74924850c38af6ff76fa1086cfde9bec9
+  output sha256: a495c56eb93a23ebab2397aa3d9666baa3e526dea2499f87a1e178bfabcebd0e
+runyan_twistor_v10: exit 0, exact output match True
+  script sha256: b4a3bf90bdd965c089ff35430b9beb7780a6cbd4d4dd1ec9e42b159a7bee2b96
+  output sha256: ba3bd11047702e18dc36217cb52a9293837084bc8d18d9c1a73e48dfe9938629
+runyan_two_scale_vacuum_v07: exit 0, exact output match True
+  script sha256: 895511b69648c97ca9893dd741c75152be5b3e78996e3f11eec33294af522c70
+  output sha256: a8609af4662645cbe2d33a16fcff65048d64d0f1e31d048b0a8afd0953001dcd
+runyan_unitarity_v12: exit 0, exact output match True
+  script sha256: fb97b37572dbd789e41faaeca75c85087af2eef9323f6d433921ab6f55489e7d
+  output sha256: 5b2c2a22c05d296e501a25a604e7d482c739ba9abbc40a5c211fe2bbdba82c4c
+
+Duplicate runyan_unitarity_v12_2.py not present in local accessible files/zip listings; cannot verify its byte identity.
+Scope: computational reproduction and selected independent analytic checks; not independent peer review, not full diagram rederivation.

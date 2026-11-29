@@ -1,0 +1,9 @@
+Starting integers: 2 through 10000 (9999)
+Distinct prefixes with endpoint >= 2 checked: 567644
+Record maxima (including initial values) checked: 36699
+Shortcut transitions executed: 567644
+Trajectories reaching 1: 9999
+Maximum transitions before stopping: 165
+Failed assertions: 0
+All comparisons use exact integer or rational arithmetic.
+Finite experiments do not establish the universal Collatz conjecture.

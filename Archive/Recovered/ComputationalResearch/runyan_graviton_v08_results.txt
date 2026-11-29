@@ -1,0 +1,13 @@
+Null-momentum linearized Einstein equation rank: 4 kernel: 6 gauge rank: 4 physical quotient: 2
+UV conformal anomaly (c,a) per sector: 1/12 1/24 two sectors: 1/6 1/12
+q=M/E, P^2/E^2, b_C, p_formal/E, p_formal/(2*m_light), R^2 derivative expansion ratio at p=m_light/10
+0.001 0.00421056447263 -0.00440155530328 0.48903178093 46.1606925018 1.1732630074e-06
+0.01 0.00375167657211 -0.00198852280125 0.686779641011 6.48265103853 5.94887331433e-05
+0.03 0.00249817627999 -0.000950888441058 0.810432335176 2.54994455551 0.000384484231947
+0.1 0.00102878475851 -0.000252234495469 1.00978758062 0.953158788828 0.00275175329504
+SM fourth moment: -9921261350.877 threshold: 315.60343584381
+Full benchmark Q: 52578738649.123 vacuum beta (fixed masses, MS): 166479376.07345 GeV^4
+beta / observed rho: 6.4030529259018e+54
+Hubble scale H_Lambda [GeV]: 1.2087667451054e-42
+dimensionless potential: lambda/(4*zeta**2) RG slope: beta_lambda/(4*zeta**2) - beta_zeta*lambda/(2*zeta**3)
+All assertions passed. Flat graviton test presupposes a tuned Minkowski background. Anomaly is UV conformal limit, not finite massive trace. No graviton-loop computation, full RG fixed point, or dynamical continuum limit.

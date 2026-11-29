@@ -1,0 +1,11 @@
+Continuous local anomaly coefficients (including formal composite U(1)_X): {'grav^2 Y': Fraction(0, 1), 'Y^3': Fraction(0, 1), 'SU3^2 Y': Fraction(0, 1), 'SU2^2 Y': Fraction(0, 1), 'grav^2 X': 0, 'X^3': 0, 'SU3^2 X': Fraction(0, 1), 'SU2^2 X': Fraction(0, 1), 'SU3^3': 0, 'Y^2 X': Fraction(0, 1), 'Y X^2': Fraction(0, 1)}
+SU2 Weyl doublets: 12 even. Global modular anomalies not tested.
+Canonical modular covariance max errors: Weinberg, sterile Majorana, charged Yukawa, Dirac identity: [1.03407254e-15 1.03407254e-15 1.21497714e-15 3.42507405e-16]
+Exact S check: target metric invariant and Q transforms by +d arg(tau). T trivial.
+Exact rank-one texture identity verified modulo Y2^2 + 2Y1Y3.
+CM D = 3 h = 1 forms = [(1, 0, 3)]
+CM D = 37 h = 2 forms = [(1, 0, 37), (2, 2, 19)]
+CM D = 137 h = 8 forms = [(1, 0, 137), (2, 2, 69), (3, -2, 46), (3, 2, 46), (6, -2, 23), (6, 2, 23), (9, -8, 17), (9, 8, 17)]
+One real bosonic mode: d V1 / d ln mu = -m^4/(32 pi^2). Fermionic sign opposite.
+Conditional covering-torus G4 Ms^2 = 6.665683583664105e-08 / r^6 (not a global compactification).
+All assertions passed. No physical masses fitted; no UV, global anomaly, flux completion or vacuum-energy cancellation established.

@@ -1,0 +1,20 @@
+ONE-LOOP CASIMIR: V R^4 = -9.795627347528305e-05 (one real matched pair; half-shift fermion)
+T6 winding cutoff 1 V R^4 partial = -2.934048362940199e-11
+T6 winding cutoff 2 V R^4 partial = -1.854567503649048e-10
+T6 winding cutoff 3 V R^4 partial = -5.285766284362405e-10
+T6 winding cutoff 4 V R^4 partial = -1.0284889907501354e-09
+g_s = 0.008109204020542403 G4 M_s^2 = 6.665683583664105e-08 / r^6
+G4 m_KK^2 = 4.865462469827815e-10 / r^8
+At r=1: Ms/MPlanck = 0.0002581798517248026 mKK/MPlanck = 2.20577933389263e-05
+SM one-generation anomaly sums: zero (including SU2 global parity)
+Q q= 1 index= 3
+u^c q= -4 index= -192
+d^c q= 2 index= 24
+L q= -3 index= -81
+e^c q= 6 index= 648
+Regge fixed-length stacked family: delta N2=10, delta N4=4
+Convergence threshold Lambda a^2 > 46.97406816387415
+Lambda a^2= 1 scaled delta action= -4.283380900692981
+Lambda a^2= 46.97406816387415 scaled delta action= 0.0
+Lambda a^2= 93.9481363277483 scaled delta action= 4.376550399755472
+No absolute G, physical positive Lambda, SM compactification, or continuum quantum gravity derived.

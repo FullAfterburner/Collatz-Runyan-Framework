@@ -1,6 +1,14 @@
 # Changelog
 
-## v2.7 - consolidation candidate
+## v2.7.1 - preservation candidate
+
+- Restored recovered computational research, historical Lean revisions, papers, and 24 spectral stage archives.
+- Restored historical visualization source packages and v4 HTML; added the v5.1 animation laboratory and static hosting entry point.
+- Reproduced the v2.7 local unified audit on 2026-11-28: 64 module identities, 1,056 distinct theorem names, identical individual axiom dependencies and zero unexpected axioms.
+- Preserved the published v2.7 tag and active Lean paths. No new audited theorems are claimed.
+- Publication, GitHub Pages deployment and candidate CI remain pending.
+
+## v2.7 - published release
 
 Local unified verification completed on 2026-11-28.
 
@@ -15,7 +23,7 @@ Local unified verification completed on 2026-11-28.
 - Added the master research paper and reproducibility package.
 - Generated the complete theorem and module inventories.
 
-Publication remains pending final automated verification.
+Published archive: https://doi.org/10.5281/zenodo.24633224.
 
 ## v2.6
 

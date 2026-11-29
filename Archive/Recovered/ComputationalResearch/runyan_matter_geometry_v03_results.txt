@@ -1,0 +1,108 @@
+N,L,k,reps 384 1 90 32 mean dist 9.562132832898172 logdet/N [-0.21612224  0.12690345 -0.24132502 -0.10601155] entropy/N 0.58420567280633
+N,L,k,reps 384 2 0 1 mean dist 5.180156657963447 logdet/N [-0.1288033   0.14695085 -0.14198087 -0.05446743] entropy/N 0.0
+N,L,k,reps 1944 1 480 32 mean dist 22.77031665487219 logdet/N [-0.21668296  0.12651255 -0.24135829 -0.10672488] entropy/N 0.6161423283506029
+N,L,k,reps 1944 2 390 32 mean dist 11.493942598430262 logdet/N [-0.20472797  0.12847363 -0.22579768 -0.10104812] entropy/N 0.5388900447318596
+N,L,k,reps 1944 3 0 1 mean dist 7.944415851775605 logdet/N [-0.1264825   0.1469616  -0.13736949 -0.05417648] entropy/N 0.0
+N,L,k,reps 6144 1 1530 16 mean dist 39.58245538621195 logdet/N [-0.21707095  0.12637052 -0.24163927 -0.10704548] entropy/N 0.6222628141222858
+N,L,k,reps 6144 2 1440 16 mean dist 26.963979580416733 logdet/N [-0.21346857  0.12698168 -0.23698358 -0.10530162] entropy/N 0.5987450341925301
+N,L,k,reps 6144 3 1050 16 mean dist 11.727901676705192 logdet/N [-0.1951639   0.1301268  -0.21373241 -0.09634085] entropy/N 0.4857422370574831
+N,L,k,reps 6144 4 0 1 mean dist 10.69021650659287 logdet/N [-0.12628039  0.14696164 -0.13683777 -0.05416829] entropy/N 0.0
+Scalar determinant reweighting, uniform ordered forests, equal seed prior.
+N= 384
+m,ns 0.1 0 winner kappa2=0 1 pair crossing -1.495567 ESS [(1, np.float64(32.0), 32), (2, np.float64(1.0), 1)] weighted distances [(1, 9.5621), (2, 5.1802)]
+ kappa2 -10 dominant L 2 logZ/N [-3.32204, 0.0]
+ kappa2 -5 dominant L 2 logZ/N [-1.36892, 0.0]
+ kappa2 -2 dominant L 2 logZ/N [-0.19704, 0.0]
+ kappa2 0 dominant L 1 logZ/N [0.0, -0.58421]
+ kappa2 1 dominant L 1 logZ/N [0.0, -0.97483]
+ kappa2 3 dominant L 1 logZ/N [0.0, -1.75608]
+m,ns 0.1 1 winner kappa2=0 1 pair crossing -1.607491 ESS [(1, np.float64(30.4), 32), (2, np.float64(1.0), 1)] weighted distances [(1, 9.4467), (2, 5.1802)]
+m,ns 0.1 2 winner kappa2=0 1 pair crossing -1.719756 ESS [(1, np.float64(25.4), 32), (2, np.float64(1.0), 1)] weighted distances [(1, 9.3164), (2, 5.1802)]
+ kappa2 -10 dominant L 2 logZ/N [-3.23447, 0.0]
+ kappa2 -5 dominant L 2 logZ/N [-1.28135, 0.0]
+ kappa2 -2 dominant L 2 logZ/N [-0.10947, 0.0]
+ kappa2 0 dominant L 1 logZ/N [0.0, -0.67178]
+ kappa2 1 dominant L 1 logZ/N [0.0, -1.0624]
+ kappa2 3 dominant L 1 logZ/N [0.0, -1.84365]
+m,ns 0.1 4 winner kappa2=0 1 pair crossing -1.945491 ESS [(1, np.float64(11.6), 32), (2, np.float64(1.0), 1)] weighted distances [(1, 9.0146), (2, 5.1802)]
+m,ns 0.1 8 winner kappa2=0 1 pair crossing -2.402178 ESS [(1, np.float64(2.3), 32), (2, np.float64(1.0), 1)] weighted distances [(1, 8.4507), (2, 5.1802)]
+ kappa2 -10 dominant L 2 logZ/N [-2.9679, 0.0]
+ kappa2 -5 dominant L 2 logZ/N [-1.01477, 0.0]
+ kappa2 -2 dominant L 1 logZ/N [0.0, -0.1571]
+ kappa2 0 dominant L 1 logZ/N [0.0, -0.93835]
+ kappa2 1 dominant L 1 logZ/N [0.0, -1.32898]
+ kappa2 3 dominant L 1 logZ/N [0.0, -2.11023]
+m,ns 0.5 0 winner kappa2=0 1 pair crossing -1.495567 ESS [(1, np.float64(32.0), 32), (2, np.float64(1.0), 1)] weighted distances [(1, 9.5621), (2, 5.1802)]
+m,ns 0.5 1 winner kappa2=0 1 pair crossing -1.521251 ESS [(1, np.float64(31.8), 32), (2, np.float64(1.0), 1)] weighted distances [(1, 9.5344), (2, 5.1802)]
+m,ns 0.5 2 winner kappa2=0 1 pair crossing -1.546983 ESS [(1, np.float64(31.1), 32), (2, np.float64(1.0), 1)] weighted distances [(1, 9.5045), (2, 5.1802)]
+m,ns 0.5 4 winner kappa2=0 1 pair crossing -1.598591 ESS [(1, np.float64(28.5), 32), (2, np.float64(1.0), 1)] weighted distances [(1, 9.4387), (2, 5.1802)]
+m,ns 0.5 8 winner kappa2=0 1 pair crossing -1.70238 ESS [(1, np.float64(20.6), 32), (2, np.float64(1.0), 1)] weighted distances [(1, 9.2871), (2, 5.1802)]
+N= 1944
+m,ns 0.1 0 winner kappa2=0 1 pair crossing -1.497226 ESS [(1, np.float64(32.0), 32), (2, np.float64(32.0), 32), (3, np.float64(1.0), 1)] weighted distances [(1, 22.7703), (2, 11.4939), (3, 7.9444)]
+ kappa2 -10 dominant L 3 logZ/N [-3.49908, -2.80473, 0.0]
+ kappa2 -5 dominant L 3 logZ/N [-1.44147, -1.13292, 0.0]
+ kappa2 -2 dominant L 3 logZ/N [-0.2069, -0.12983, 0.0]
+ kappa2 0 dominant L 1 logZ/N [0.0, -0.07725, -0.61614]
+ kappa2 1 dominant L 1 logZ/N [0.0, -0.15441, -1.02766]
+ kappa2 3 dominant L 1 logZ/N [0.0, -0.30873, -1.85071]
+m,ns 0.1 1 winner kappa2=0 1 pair crossing -1.606982 ESS [(1, np.float64(24.8), 32), (2, np.float64(25.3), 32), (3, np.float64(1.0), 1)] weighted distances [(1, 22.097), (2, 11.1654), (3, 7.9444)]
+m,ns 0.1 2 winner kappa2=0 1 pair crossing -1.717059 ESS [(1, np.float64(13.9), 32), (2, np.float64(16.7), 32), (3, np.float64(1.0), 1)] weighted distances [(1, 21.4944), (2, 10.9138), (3, 7.9444)]
+ kappa2 -10 dominant L 3 logZ/N [-3.40862, -2.72619, 0.0]
+ kappa2 -5 dominant L 3 logZ/N [-1.351, -1.05437, 0.0]
+ kappa2 -2 dominant L 3 logZ/N [-0.11644, -0.05129, 0.0]
+ kappa2 0 dominant L 1 logZ/N [0.0, -0.08917, -0.70661]
+ kappa2 1 dominant L 1 logZ/N [0.0, -0.16633, -1.11813]
+ kappa2 3 dominant L 1 logZ/N [0.0, -0.32065, -1.94118]
+m,ns 0.1 4 winner kappa2=0 1 pair crossing -1.937936 ESS [(1, np.float64(5.2), 32), (2, np.float64(7.3), 32), (3, np.float64(1.0), 1)] weighted distances [(1, 20.6109), (2, 10.5155), (3, 7.9444)]
+m,ns 0.1 8 winner kappa2=0 1 pair crossing -2.380921 ESS [(1, np.float64(2.4), 32), (2, np.float64(2.5), 32), (3, np.float64(1.0), 1)] weighted distances [(1, 19.8662), (2, 10.1456), (3, 7.9444)]
+ kappa2 -10 dominant L 3 logZ/N [-3.13542, -2.48912, 0.0]
+ kappa2 -5 dominant L 3 logZ/N [-1.07781, -0.81731, 0.0]
+ kappa2 -2 dominant L 2 logZ/N [-0.02902, 0.0, -0.18578]
+ kappa2 0 dominant L 1 logZ/N [0.0, -0.1253, -0.9798]
+ kappa2 1 dominant L 1 logZ/N [0.0, -0.20246, -1.39133]
+ kappa2 3 dominant L 1 logZ/N [0.0, -0.35678, -2.21437]
+m,ns 0.5 0 winner kappa2=0 1 pair crossing -1.497226 ESS [(1, np.float64(32.0), 32), (2, np.float64(32.0), 32), (3, np.float64(1.0), 1)] weighted distances [(1, 22.7703), (2, 11.4939), (3, 7.9444)]
+m,ns 0.5 1 winner kappa2=0 1 pair crossing -1.5221 ESS [(1, np.float64(30.5), 32), (2, np.float64(30.5), 32), (3, np.float64(1.0), 1)] weighted distances [(1, 22.591), (2, 11.397), (3, 7.9444)]
+m,ns 0.5 2 winner kappa2=0 1 pair crossing -1.547035 ESS [(1, np.float64(26.0), 32), (2, np.float64(27.0), 32), (3, np.float64(1.0), 1)] weighted distances [(1, 22.3995), (2, 11.33), (3, 7.9444)]
+m,ns 0.5 4 winner kappa2=0 1 pair crossing -1.597106 ESS [(1, np.float64(15.0), 32), (2, np.float64(18.4), 32), (3, np.float64(1.0), 1)] weighted distances [(1, 22.0143), (2, 11.2388), (3, 7.9444)]
+m,ns 0.5 8 winner kappa2=0 1 pair crossing -1.697938 ESS [(1, np.float64(5.7), 32), (2, np.float64(8.1), 32), (3, np.float64(1.0), 1)] weighted distances [(1, 21.4292), (2, 11.1413), (3, 7.9444)]
+N= 6144
+m,ns 0.1 0 winner kappa2=0 1 pair crossing -1.499287 ESS [(1, np.float64(16.0), 16), (2, np.float64(16.0), 16), (3, np.float64(16.0), 16), (4, np.float64(1.0), 1)] weighted distances [(1, 39.5825), (2, 26.964), (3, 11.7279), (4, 10.6902)]
+ kappa2 -10 dominant L 4 logZ/N [-3.52813, -3.3075, -2.36257, 0.0]
+ kappa2 -5 dominant L 4 logZ/N [-1.45293, -1.35438, -0.93841, 0.0]
+ kappa2 -2 dominant L 4 logZ/N [-0.20782, -0.1825, -0.08392, 0.0]
+ kappa2 0 dominant L 1 logZ/N [0.0, -0.02352, -0.13652, -0.62226]
+ kappa2 1 dominant L 1 logZ/N [0.0, -0.04793, -0.26673, -1.0373]
+ kappa2 3 dominant L 1 logZ/N [0.0, -0.09676, -0.52715, -1.86738]
+m,ns 0.1 1 winner kappa2=0 1 pair crossing -1.608823 ESS [(1, np.float64(8.0), 16), (2, np.float64(9.5), 16), (3, np.float64(10.5), 16), (4, np.float64(1.0), 1)] weighted distances [(1, 37.8189), (2, 25.2558), (3, 11.627), (4, 10.6902)]
+m,ns 0.1 2 winner kappa2=0 1 pair crossing -1.71863 ESS [(1, np.float64(3.6), 16), (2, np.float64(5.0), 16), (3, np.float64(5.4), 16), (4, np.float64(1.0), 1)] weighted distances [(1, 35.9788), (2, 24.191), (3, 11.5516), (4, 10.6902)]
+ kappa2 -10 dominant L 4 logZ/N [-3.43709, -3.22012, -2.29352, 0.0]
+ kappa2 -5 dominant L 4 logZ/N [-1.3619, -1.26699, -0.86937, 0.0]
+ kappa2 -2 dominant L 4 logZ/N [-0.11678, -0.09512, -0.01488, 0.0]
+ kappa2 0 dominant L 1 logZ/N [0.0, -0.02717, -0.15851, -0.7133]
+ kappa2 1 dominant L 1 logZ/N [0.0, -0.05158, -0.28872, -1.12834]
+ kappa2 3 dominant L 1 logZ/N [0.0, -0.10041, -0.54914, -1.95842]
+m,ns 0.1 4 winner kappa2=0 1 pair crossing -1.93856 ESS [(1, np.float64(2.2), 16), (2, np.float64(2.7), 16), (3, np.float64(2.6), 16), (4, np.float64(1.0), 1)] weighted distances [(1, 34.5215), (2, 23.5877), (3, 11.4371), (4, 10.6902)]
+m,ns 0.1 8 winner kappa2=0 1 pair crossing -2.378619 ESS [(1, np.float64(1.9), 16), (2, np.float64(1.8), 16), (3, np.float64(1.7), 16), (4, np.float64(1.0), 1)] weighted distances [(1, 34.2298), (2, 23.7504), (3, 11.3423), (4, 10.6902)]
+ kappa2 -10 dominant L 4 logZ/N [-3.16317, -2.95728, -2.08575, 0.0]
+ kappa2 -5 dominant L 4 logZ/N [-1.08798, -1.00415, -0.66159, 0.0]
+ kappa2 -2 dominant L 3 logZ/N [-0.03576, -0.02518, 0.0, -0.1929]
+ kappa2 0 dominant L 1 logZ/N [0.0, -0.03825, -0.22466, -0.98722]
+ kappa2 1 dominant L 1 logZ/N [0.0, -0.06266, -0.35487, -1.40226]
+ kappa2 3 dominant L 1 logZ/N [0.0, -0.11149, -0.61528, -2.23234]
+m,ns 0.5 0 winner kappa2=0 1 pair crossing -1.499287 ESS [(1, np.float64(16.0), 16), (2, np.float64(16.0), 16), (3, np.float64(16.0), 16), (4, np.float64(1.0), 1)] weighted distances [(1, 39.5825), (2, 26.964), (3, 11.7279), (4, 10.6902)]
+m,ns 0.5 1 winner kappa2=0 1 pair crossing -1.524119 ESS [(1, np.float64(14.0), 16), (2, np.float64(14.6), 16), (3, np.float64(13.4), 16), (4, np.float64(1.0), 1)] weighted distances [(1, 39.3575), (2, 26.4935), (3, 11.7014), (4, 10.6902)]
+m,ns 0.5 2 winner kappa2=0 1 pair crossing -1.549002 ESS [(1, np.float64(9.8), 16), (2, np.float64(11.8), 16), (3, np.float64(8.8), 16), (4, np.float64(1.0), 1)] weighted distances [(1, 38.9311), (2, 26.0202), (3, 11.6851), (4, 10.6902)]
+m,ns 0.5 4 winner kappa2=0 1 pair crossing -1.598908 ESS [(1, np.float64(4.6), 16), (2, np.float64(7.3), 16), (3, np.float64(3.7), 16), (4, np.float64(1.0), 1)] weighted distances [(1, 37.9362), (2, 25.1746), (3, 11.6307), (4, 10.6902)]
+m,ns 0.5 8 winner kappa2=0 1 pair crossing -1.699018 ESS [(1, np.float64(2.2), 16), (2, np.float64(3.6), 16), (3, np.float64(1.7), 16), (4, np.float64(1.0), 1)] weighted distances [(1, 36.7486), (2, 24.156), (3, 11.4915), (4, 10.6902)]
+
+Arithmetic two-scalar mass pair: illustrative M*a=0.01, not fixed by arithmetic
+masses 0.05297058540778355 0.25297058540778355
+N 384 winner at zero 1 pair crossing -1.6891290631288216 ESS and distance by seed [(1, np.float64(27.685824667624246), 9.381713215361737), (2, np.float64(1.0), 5.180156657963447)]
+N 1944 winner at zero 1 pair crossing -1.6879068276378701 ESS and distance by seed [(1, np.float64(16.071192953763823), 21.657500865516596), (2, np.float64(19.545439546429154), 11.043922564593874), (3, np.float64(1.0), 7.944415851775605)]
+N 6144 winner at zero 1 pair crossing -1.6896624883546008 ESS and distance by seed [(1, np.float64(4.397903323082975), 36.58387016595069), (2, np.float64(5.77652218496324), 24.350993699699366), (3, np.float64(6.210366516343108), 11.566490194846736), (4, np.float64(1.0), 10.69021650659287)]
+
+Exact scalar Gaussian decimation of five child vertices (K5):
+mass 0 induced off-diagonal stiffness -0.03333333333333333 diagonal correction -0.06666666666666668 logdet child block -0.8801516852582819
+mass 0.1 induced off-diagonal stiffness -0.031483667847304206 diagonal correction -0.06454151908697364 logdet child block -0.7981663098300695
+mass 0.5 induced off-diagonal stiffness -0.012260536398467433 diagonal correction -0.039846743295019166 logdet child block 0.6877465295121604

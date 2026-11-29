@@ -1,0 +1,30 @@
+Arithmetic eigenvalue magnitudes: [ 5.29705854 25.29705854]
+Chosen M/cutoff: 0.01
+Masses/cutoff: [0.05297059 0.25297059]
+Curvature integrals / cutoff^2: [0.98232231 0.79500074]
+Induced G * cutoff^2: 3.5351959768954075
+Flat vacuum trace: 4 real scalars - 4 Dirac components = 0 for each mass.
+
+S^4 test: u * supertrace should approach 2, not zero:
+0.1 2.124649698757
+0.03 2.035698421144
+0.01 2.011743643915
+0.003 2.003506908373
+0.001 2.001167433643
+0.0003 2.000350069008
+
+Radius in cutoff lengths | Gamma | -Gamma/r^2 | predicted limiting sum I
+  2     -17.76788188 4.4419704702 1.7773230532 (quadrature error 6.4e-10)
+  4     -36.50413510 2.2815084436 1.7773230532 (quadrature error 9.3e-10)
+  8    -119.93438283 1.8739747317 1.7773230532 (quadrature error 1.3e-09)
+ 16    -460.02869601 1.7969870938 1.7773230532 (quadrature error 4.2e-08)
+ 32   -1824.53146990 1.7817690136 1.7773230532 (quadrature error 3.3e-07)
+ 64   -7284.34728097 1.7784050979 1.7773230532 (quadrature error 1.4e-06)
+
+Flat Wilson kernel: a, lambda(p=1)/p^2, error
+0.200 0.996671107938 0.00332889
+0.100 0.999166944395 0.000833056
+0.050 0.999791684027 0.000208316
+0.025 0.999947917752 5.20822e-05
+Wilson massless Brillouin corners: 1 zero, 15 lifted (not a chiral gauge theory).
+Scope: flat lattice benchmark and round-sphere continuum heat kernels only; no dynamical triangulation or Lorentzian continuum proof.

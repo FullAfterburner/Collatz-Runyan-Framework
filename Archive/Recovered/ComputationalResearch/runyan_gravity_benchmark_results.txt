@@ -1,0 +1,16 @@
+D=3: exact Pell and extended Lorentz isometry; rapidity=1.31695789692; 1-beta=0.133974596216
+D=37: exact Pell and extended Lorentz isometry; rapidity=4.98355970529; 1-beta=9.38306359091e-05
+D=137: exact Pell and extended Lorentz isometry; rapidity=16.3141677344; 1-beta=1.35121341352e-14
+det dimensionless internal metric: 15207
+volume factor relative to equal radii: 123.31666554038834
+G4 ratio at fixed G10 and R: 0.008109204020542403
+V6/R^6 with 2pi-periodic angles: 7587539.816849246
+pure KK masses squared in units 1/R^2: ['1/3', '1/37', '1/137']
+lightest pure KK mass in units 1/R: 0.0854357657716761
+First six nonzero pure KK levels (mass squared, momentum multiplicity): [(Fraction(1, 137), 2), (Fraction(1, 37), 2), (Fraction(4, 137), 2), (Fraction(174, 5069), 4), (Fraction(285, 5069), 4), (Fraction(9, 137), 2)]
+Planck LCDM benchmark Lambda [m^-2]: 1.0909105028380932e-52
+Lambda*lP^2: 2.8497640182171697e-122
+Vacuum energy density [J/m^3]: 5.253229220958008e-10
+Vacuum energy fourth-root [eV]: 0.002240365322934731
+EW scale (100 GeV)^4 / observed vacuum density: 3.969397870624397e+54
+Unmodified flat supersymmetric torus: Lambda=0, moduli unfixed; no prediction of G4.

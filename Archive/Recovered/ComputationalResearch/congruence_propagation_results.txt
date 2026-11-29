@@ -1,0 +1,8 @@
+TOTAL: {'patterns': 7551, 'integral_patterns': 1, 'shadow_systems': 37755, 'separation_checks': 59022}
+Example: rational core 3/11, h=2,t=4
+depth=1, modulus=6, least residue=3, defect=30
+depth=2, modulus=36, least residue=33, defect=360
+depth=3, modulus=216, least residue=177, defect=1944
+depth=4, modulus=1296, least residue=825, defect=9072
+depth=5, modulus=7776, least residue=2121, defect=23328
+depth=6, modulus=46656, least residue=25449, defect=279936

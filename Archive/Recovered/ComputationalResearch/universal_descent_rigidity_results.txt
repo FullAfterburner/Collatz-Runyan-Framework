@@ -1,0 +1,9 @@
+Starts: 9999; cap: 1000 shortcut steps per start
+Prefixes checked: 34591
+First descents observed: 9999; unfinished: 0
+Maximum first descent depth: 81
+Distinct-visit sixth-power certificates at first descent: 9997
+Ordinary constant-floor certificates at first descent: 9995
+New only: 2; old only: 0
+First new-only example (n,k,a,endpoint): (27, 59, 37, 23)
+All exact assertions passed.
