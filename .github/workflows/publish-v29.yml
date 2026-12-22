@@ -1,0 +1,64 @@
+name: Publish verified CRF v2.9
+on:
+  push:
+    branches: [publish-v2.9-d6c25315]
+permissions:
+  contents: write
+jobs:
+  release:
+    if: github.repository == 'FullAfterburner/Collatz-Runyan-Framework'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Publish the reviewed merge commit only
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: FullAfterburner/Collatz-Runyan-Framework
+        run: |
+          set -eu
+          test "$(gh api repos/$GH_REPO/commits/main --jq .sha)" = "d6c25315ed7b002603357586eb0937e02d7dcb73"
+          gh release create v2.9 --target d6c25315ed7b002603357586eb0937e02d7dcb73 --title 'Collatz–Runyan Framework v2.9 — First crossings and parity bands' --notes-file - <<'RELEASE_TEXT'
+          **Jake Thomas Runyan · Collatz–Runyan Framework · Version 2.9**
+          
+          This release studies two questions about the shortcut Collatz map. When the multiplicative factor first falls below one, does the orbit also fall below its initial value? If the factor never falls below one, how frequently can it remain small? The formal development gives a bounded answer to the first question and conditional estimates for the second. **Universal convergence remains open.**
+          
+          ### Definitions and bounded descent
+          
+          Start at an integer n ≥ 2. At an even input x, take x/2. At an odd input x, take (3x + 1)/2. Write x(k) for the value after k steps and s(k) for the number of odd inputs among those steps. Define R(k) = 3^s(k) / 2^k. The additive term at odd steps means that R(k) < 1 alone does not immediately imply x(k) < n.
+          
+          For every first crossing at a step k ≤ 484, the formal result establishes x(k) < n. For each horizon D from 54 through 484 inclusive, the prefix-credit certificate Covers29 J D holds exactly when J ≥ 39. The number 39 measures the minimum prefix allowance for this specific test. It places no universal bound on stopping time. See Transfer484.lean.
+          
+          ### Conditional estimates for trajectories without a first crossing
+          
+          Assume R(k) ≥ 1 at every step. Under this hypothesis, the orbit has distinct values. Bounding the corrections at the distinct odd inputs yields
+          
+              (2^k x(k))^6 ≤ (k + 1) (3^s(k) n)^6.
+          
+          Let N count the indices from 0 through K for which R(i) ≤ A, with A a nonnegative integer. OddSector29.lean establishes
+          
+              N^6 ≤ (K + 1) (A n)^6.
+          
+          For fixed n, if A varies with K subject to A^q ≤ (K + 1)^p, where p ≥ 0 and q > 0 are integers with 6p < 5q, these bounds imply that N/(K + 1) tends to zero. The exponent 5/6 marks the limit of this estimate. The argument neither excludes all surviving trajectories nor covers first crossings beyond step 484.
+          
+          ### Scope and reproducibility
+          
+          The audit covers **105 Lean modules and 1,382 distinct named declarations**. The inventory includes arithmetic dynamics, geometric and spectral work, and supplementary lepton, cosmology and energy-condition models. The model results depend on their mathematical hypotheses. They do not establish experimental agreement or physical realizability.
+          
+          The portable Windows rebuild and [Linux audit](https://github.com/FullAfterburner/Collatz-Runyan-Framework/actions/runs/50980855123) matched all 1,382 recorded axiom reports. The [v2.7 regression audit](https://github.com/FullAfterburner/Collatz-Runyan-Framework/actions/runs/50980854957) also passed. The only dependencies permitted by the audit are propext, Classical.choice and Quot.sound. No audited name reported sorryAx. Counts describe the selected inventory and do not measure independent discoveries or peer review.
+          
+          From CRF-v2.9 in a clean checkout with Git, elan and Python 3.10 or later, run
+          
+              python3 verify.py --files-only
+              lake exe cache get
+              lake env python3 verify.py
+          
+          The distribution pins Lean 4.19.0 and Mathlib revision c44e0c8ee63ca166450922a373c7409c5d26b00b. The full command rebuilds project modules and compares the joint reports with expected-axioms.json.
+          
+          ### Citation and provenance
+          
+          Runyan, Jake Thomas. Collatz–Runyan Framework, version 2.9. Software and accompanying research note. The previous [v2.7 archive](https://doi.org/10.5281/zenodo.24633224) remains available for reproducing that edition.
+
+          [Research note](https://github.com/FullAfterburner/Collatz-Runyan-Framework/blob/v2.9/CRF-v2.9/CRF-v2.9.pdf) · [Reproduction instructions](https://github.com/FullAfterburner/Collatz-Runyan-Framework/blob/v2.9/CRF-v2.9/VERIFICATION.md)
+          RELEASE_TEXT
+          gh release view v2.9 --json url,tagName,isDraft
+          test "$(gh api repos/$GH_REPO/commits/v2.9 --jq .sha)" = "d6c25315ed7b002603357586eb0937e02d7dcb73"
