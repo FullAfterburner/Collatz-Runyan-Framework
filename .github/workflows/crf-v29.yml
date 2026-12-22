@@ -1,0 +1,26 @@
+name: CRF v2.9 full audit
+on:
+  workflow_dispatch:
+  pull_request:
+    paths: ['CRF-v2.9/**', '.github/workflows/crf-v29.yml']
+  push:
+    tags: ['v2.9']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    defaults:
+      run:
+        working-directory: CRF-v2.9
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 verify.py --files-only
+      - run: |
+          curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - run: lake exe cache get
+      - run: lake env python3 verify.py

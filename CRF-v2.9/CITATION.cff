@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this software using the version you verified."
+title: "Collatz–Runyan Framework"
+version: "2.9"
+authors:
+  - family-names: Runyan
+    given-names: Jake Thomas
+repository-code: "https://github.com/FullAfterburner/Collatz-Runyan-Framework"
+type: software

@@ -1,4 +1,13 @@
-# The Collatz-Runyan Framework
+# The Collatz–Runyan Framework
+
+## v2.9 · First crossings and parity bands
+
+[Research note](CRF-v2.9/CRF-v2.9.pdf) · [Lean sources](CRF-v2.9/source) · [Reproduce the audit](CRF-v2.9/VERIFICATION.md) · [Declaration inventory](CRF-v2.9/expected-axioms.json)
+
+The Windows rebuild checked 105 modules and matched 1,382 selected declarations and their axiom dependencies. The prefix-credit threshold is 39 for horizons 54–484. The sixth-power visit bound assumes no first multiplicative crossing. Universal convergence remains open. The inventory includes supplementary physical models and does not establish empirical validity.
+
+## Earlier releases and preservation notes
+
 
 **A formally verified research program in arithmetic dynamics,
 number theory, modular geometry and spectral analysis.**
@@ -156,3 +165,4 @@ The previous v2.6 archival DOI remains:
 https://doi.org/10.5281/zenodo.24573216
 
 See [CITATION.cff](CITATION.cff) and [LICENSE](LICENSE).
+
