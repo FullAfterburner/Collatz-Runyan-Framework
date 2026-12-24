@@ -1,5 +1,11 @@
 # The Collatz–Runyan Framework
 
+## v3.0 · Pell–triangular dynamics and reflection symmetry
+
+[Research overview](CRF-v3.0/README.md) · [Lean sources](CRF-v3.0/source) · [Reproduce the audit](CRF-v3.0/VERIFICATION.md) · [Declaration inventory](CRF-v3.0/expected-axioms.json)
+
+The Lean 4.19.0 rebuild checked 126 modules and matched 1,575 selected declarations and their axiom dependencies. The 21 new modules study a Pell-generated family of triangular numbers. They establish reflection symmetry for finite parity patterns and necessary conditions for a first failure of the proposed contraction deadline. The deadline question and universal Collatz convergence remain open.
+
 ## v2.9 · First crossings and parity bands
 
 [Research note](CRF-v2.9/CRF-v2.9.pdf) · [Lean sources](CRF-v2.9/source) · [Reproduce the audit](CRF-v2.9/VERIFICATION.md) · [Declaration inventory](CRF-v2.9/expected-axioms.json)

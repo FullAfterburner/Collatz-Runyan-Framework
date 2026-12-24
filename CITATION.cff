@@ -1,7 +1,7 @@
 cff-version: 1.2.0
-message: "Please cite this software using the version you verified."
+message: "Please cite the version you verified."
 title: "Collatz–Runyan Framework"
-version: "2.9"
+version: "3.0"
 authors:
   - family-names: Runyan
     given-names: Jake Thomas
