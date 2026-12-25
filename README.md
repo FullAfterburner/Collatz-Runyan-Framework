@@ -6,6 +6,29 @@
 
 The Lean 4.19.0 rebuild checked 126 modules and matched 1,575 selected declarations and their axiom dependencies. The 21 new modules study a Pell-generated family of triangular numbers. They establish reflection symmetry for finite parity patterns and necessary conditions for a first failure of the proposed contraction deadline. The deadline question and universal Collatz convergence remain open.
 
+### Related Work and Acknowledgments
+
+On December 25, 2026, I became aware of Dorian Wiebrecht's
+preprint exploring related mathematical structures involving
+triangular numbers, centered hexagonal numbers, and Pell-type
+equations over the quadratic field Q(√6).
+
+I acknowledge the mathematical overlap between our respective
+investigations and appreciate his contribution to the study
+of these arithmetic relationships.
+
+The Collatz–Runyan Framework investigates related structures
+in the context of Collatz dynamics, parity sequences, and
+arithmetic reflection symmetries.
+
+**Reference**
+
+Wiebrecht, D. (2026).
+*Triangular Core Relations Between Octagonal, Hexagonal,
+and Quantum State Systems*. Zenodo.
+
+https://doi.org/10.5281/zenodo.23107050
+
 ## v2.9 · First crossings and parity bands
 
 [Research note](CRF-v2.9/CRF-v2.9.pdf) · [Lean sources](CRF-v2.9/source) · [Reproduce the audit](CRF-v2.9/VERIFICATION.md) · [Declaration inventory](CRF-v2.9/expected-axioms.json)
