@@ -1,33 +1,48 @@
 # The Collatz–Runyan Framework
 
-## v3.0 · Pell–triangular dynamics and reflection symmetry
+## v3.7 · Capped hitting times and survivor bounds
 
-[Research overview](CRF-v3.0/README.md) · [Lean sources](CRF-v3.0/source) · [Reproduce the audit](CRF-v3.0/VERIFICATION.md) · [Declaration inventory](CRF-v3.0/expected-axioms.json)
+[Research note](CRF-v3.7/Research.md) · [Lean sources](CRF-v3.7/source) · [Reproduction instructions](CRF-v3.7/README.md) · [Axiom inventory](CRF-v3.7/expected-axioms.json)
 
-The Lean 4.19.0 rebuild checked 126 modules and matched 1,575 selected declarations and their axiom dependencies. The 21 new modules study a Pell-generated family of triangular numbers. They establish reflection symmetry for finite parity patterns and necessary conditions for a first failure of the proposed contraction deadline. The deadline question and universal Collatz convergence remain open.
+This release extends v3.0 with 22 proof modules. The v3.7 Lean development
+relates normalized capped hitting times to survivor counts at fractional
+deadlines. It also formalizes conditional reductions using a fixed-target
+predecessor-density hypothesis. The joint audit matches 1,685 selected
+axiom reports across 148 proof modules. The statistical estimates needed
+to obtain universal convergence are open. See CRF-v3.7/README.md for
+reproduction instructions and CRF-v3.7/Research.md for mathematical scope.
 
-### Related Work and Acknowledgments
+The fresh Windows rebuild and the Linux joint audit produced byte-for-byte identical reports for 1,685 selected declarations across 148 proof modules.
 
-On December 25, 2026, I became aware of Dorian Wiebrecht's
-preprint exploring related mathematical structures involving
-triangular numbers, centered hexagonal numbers, and Pell-type
-equations over the quadratic field Q(√6).
+### Independent research and AI assistance
 
-I acknowledge the mathematical overlap between our respective
-investigations and appreciate his contribution to the study
-of these arithmetic relationships.
+I first learned of Dorian Wiebrecht’s independent research on December 25, 2026. Before then, I had studied these mathematical relationships independently of his work. I began by learning on my own and later used AI assistance to explore the mathematics, develop Lean proofs, and check my results.
 
-The Collatz–Runyan Framework investigates related structures
-in the context of Collatz dynamics, parity sequences, and
-arithmetic reflection symmetries.
+I acknowledge the overlap between our investigations of triangular numbers, centered hexagonal numbers, and Pell-type equations over ℚ(√6). I appreciate Wiebrecht’s contribution to the study of these relationships. My work in the Collatz–Runyan Framework examines them in connection with Collatz dynamics, parity sequences, and arithmetic reflection symmetries.
 
-**Reference**
+Jake Thomas Runyan
 
 Wiebrecht, D. (2026).
 *Triangular Core Relations Between Octagonal, Hexagonal,
 and Quantum State Systems*. Zenodo.
 
 https://doi.org/10.5281/zenodo.23107050
+
+### Related work on Collatz predecessors
+
+I acknowledge Lech Mazur's *Positive Lower Density of Collatz Predecessors*
+(2026), developed with OpenAI Codex as documented by ProofAtlas.
+The CRF v3.6 conditional reductions use a statement of the fixed-target
+predecessor result as an explicit hypothesis. The external proof is
+separate from the CRF verification.
+
+https://www.proofatlas.ai/formalizations/positive-lower-density-collatz-predecessors/
+
+## v3.0 · Pell–triangular dynamics and reflection symmetry
+
+[Research overview](CRF-v3.0/README.md) · [Lean sources](CRF-v3.0/source) · [Reproduce the audit](CRF-v3.0/VERIFICATION.md) · [Declaration inventory](CRF-v3.0/expected-axioms.json)
+
+The Lean 4.19.0 rebuild checked 126 modules and matched 1,575 selected declarations and their axiom dependencies. The 21 new modules study a Pell-generated family of triangular numbers. They establish reflection symmetry for finite parity patterns and necessary conditions for a first failure of the proposed contraction deadline. The deadline question and universal Collatz convergence remain open.
 
 ## v2.9 · First crossings and parity bands
 
@@ -181,7 +196,9 @@ Kernel verification is not a substitute for external peer review.
 
 ## Citation
 
-The latest published release is v2.7:
+[Zenodo record for all versions](https://doi.org/10.5281/zenodo.24517627) · [v3.0 archive](https://doi.org/10.5281/zenodo.25593306)
+
+The v2.7 archive remains available at
 
 https://doi.org/10.5281/zenodo.24633224
 
@@ -194,4 +211,3 @@ The previous v2.6 archival DOI remains:
 https://doi.org/10.5281/zenodo.24573216
 
 See [CITATION.cff](CITATION.cff) and [LICENSE](LICENSE).
-
